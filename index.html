@@ -19,57 +19,62 @@
 
 <body>
 
-    <!-- ========== AUTH SCREEN ========== -->
+    ]
     <div id="auth-screen" class="auth-screen">
-        <!-- Animated background shapes -->
+
         <div class="auth-bg">
             <div class="auth-shape auth-shape-1"></div>
             <div class="auth-shape auth-shape-2"></div>
             <div class="auth-shape auth-shape-3"></div>
         </div>
 
-        <!-- Left Branding Panel -->
+
         <div class="auth-left">
             <div class="auth-brand">
-                <div class="auth-brand-icon">
-                    <i class="ph-fill ph-graduation-cap"></i>
+                <div class="auth-badge">
+                    <i class="ph-fill ph-buildings"></i>
+                    <span>University Career & Placement Network</span>
                 </div>
-                <h1 class="auth-brand-name">Place<span class="accent">Me</span></h1>
-                <p class="auth-brand-tagline">Student Placement Management System</p>
+                <div class="auth-brand-header">
+                    <div class="auth-brand-icon">
+                        <i class="ph-fill ph-graduation-cap"></i>
+                    </div>
+                    <div>
+                        <h1 class="auth-brand-name">Place<span class="accent">Me</span></h1>
+                        <p class="auth-brand-tagline">Campus Placement & Recruitment Automation Portal</p>
+                    </div>
+                </div>
             </div>
 
             <div class="auth-features">
                 <div class="auth-feature">
                     <div class="auth-feature-icon student-color">
-                        <i class="ph ph-student"></i>
+                        <i class="ph-bold ph-student"></i>
                     </div>
                     <div class="auth-feature-text">
-                        <div class="auth-feature-title">For Students</div>
-                        <div class="auth-feature-desc">Register, build profile, apply to jobs and track your placement
-                            journey in
-                            real-time</div>
+                        <div class="auth-feature-title">Student Career Hub</div>
+                        <div class="auth-feature-desc">Access verified campus drives, submit applications, track
+                            interview rounds, and receive real-time offer updates.</div>
                     </div>
                 </div>
                 <div class="auth-feature">
                     <div class="auth-feature-icon recruiter-color">
-                        <i class="ph ph-buildings"></i>
+                        <i class="ph-bold ph-buildings"></i>
                     </div>
                     <div class="auth-feature-text">
-                        <div class="auth-feature-title">For Recruiters</div>
-                        <div class="auth-feature-desc">Post job openings, filter candidates by skills & CGPA, manage
-                            hiring
-                            pipeline</div>
+                        <div class="auth-feature-title">Corporate Hiring Suite</div>
+                        <div class="auth-feature-desc">Publish recruitment drives, filter candidates by skills and CGPA,
+                            manage rounds, and release digital offer letters.</div>
                     </div>
                 </div>
                 <div class="auth-feature">
                     <div class="auth-feature-icon admin-color">
-                        <i class="ph ph-shield-check"></i>
+                        <i class="ph-bold ph-shield-check"></i>
                     </div>
                     <div class="auth-feature-text">
-                        <div class="auth-feature-title">For Placement Officers</div>
-                        <div class="auth-feature-desc">Full control — analytics dashboard, approvals, reports and smart
-                            matching
-                        </div>
+                        <div class="auth-feature-title">Placement Cell Command Center</div>
+                        <div class="auth-feature-desc">Institutional analytics, drive approvals, eligibility criteria
+                            automation, and real-time recruitment audits.</div>
                     </div>
                 </div>
             </div>
@@ -77,16 +82,21 @@
             <div class="auth-stats">
                 <div class="auth-stat">
                     <div class="auth-stat-value">500+</div>
-                    <div class="auth-stat-label">Students</div>
+                    <div class="auth-stat-label">Enrolled Candidates</div>
                 </div>
                 <div class="auth-stat">
                     <div class="auth-stat-value">120+</div>
-                    <div class="auth-stat-label">Companies</div>
+                    <div class="auth-stat-label">Hiring Partners</div>
                 </div>
                 <div class="auth-stat">
                     <div class="auth-stat-value">85%</div>
-                    <div class="auth-stat-label">Placement Rate</div>
+                    <div class="auth-stat-label">Placement Record</div>
                 </div>
+            </div>
+
+            <div class="auth-footer-note">
+                <i class="ph ph-lock-key"></i>
+                <span>Secure 256-Bit SSL Encrypted Campus Authentication</span>
             </div>
         </div>
 
@@ -95,39 +105,45 @@
             <div class="auth-card glass-card">
 
                 <!-- Role Selector -->
-                <div class="role-selector">
-                    <button class="role-btn active" id="role-student" onclick="selectRole('student')">
-                        <i class="ph ph-student"></i>
-                        <span>Student</span>
-                    </button>
-                    <button class="role-btn" id="role-recruiter" onclick="selectRole('recruiter')">
-                        <i class="ph ph-buildings"></i>
-                        <span>Recruiter</span>
-                    </button>
-                    <button class="role-btn" id="role-admin" onclick="selectRole('admin')">
-                        <i class="ph ph-shield-check"></i>
-                        <span>Admin</span>
-                    </button>
+                <div class="role-selector-wrapper">
+                    <span class="role-selector-label">SELECT ACCESS PORTAL</span>
+                    <div class="role-selector">
+                        <button type="button" class="role-btn active" id="role-student" onclick="selectRole('student')">
+                            <i class="ph ph-student"></i>
+                            <span>Student</span>
+                        </button>
+                        <button type="button" class="role-btn" id="role-recruiter" onclick="selectRole('recruiter')">
+                            <i class="ph ph-buildings"></i>
+                            <span>Recruiter</span>
+                        </button>
+                        <button type="button" class="role-btn" id="role-admin" onclick="selectRole('admin')">
+                            <i class="ph ph-shield-check"></i>
+                            <span>Placement Cell</span>
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Tab Switcher (hidden for admin) -->
                 <div class="auth-tabs" id="auth-tabs">
-                    <button class="auth-tab active" id="tab-login" onclick="switchTab('login')">Sign In</button>
-                    <button class="auth-tab" id="tab-register" onclick="switchTab('register')">Register</button>
+                    <button type="button" class="auth-tab active" id="tab-login" onclick="switchTab('login')">Sign
+                        In</button>
+                    <button type="button" class="auth-tab" id="tab-register" onclick="switchTab('register')">Create
+                        Account</button>
                 </div>
 
                 <!-- ====== LOGIN FORM ====== -->
                 <form id="login-form" class="auth-form" autocomplete="on" onsubmit="handleLogin(event); return false;">
                     <div class="auth-form-header">
-                        <div class="auth-form-title" id="login-title">Welcome Back 👋</div>
-                        <div class="auth-form-subtitle" id="login-subtitle">Sign in to your student account</div>
+                        <div class="auth-form-title" id="login-title">Sign In</div>
+                        <div class="auth-form-subtitle" id="login-subtitle">Enter your institutional credentials to
+                            access your account</div>
                     </div>
 
                     <div class="form-group">
                         <label for="login-email">Email Address</label>
                         <div class="input-wrapper">
                             <i class="ph ph-envelope"></i>
-                            <input type="email" id="login-email" placeholder="your@email.com" required
+                            <input type="email" id="login-email" placeholder="name@domain.edu" required
                                 autocomplete="username" />
                         </div>
                     </div>
@@ -136,34 +152,31 @@
                         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px">
                             <label for="login-password" style="margin-bottom:0">Password</label>
                             <a href="#" onclick="showForgotPasswordModal(); return false;"
-                                style="font-size:0.78rem; color:var(--accent-cyan); text-decoration:none; font-weight:500">Forgot
+                                style="font-size:0.8rem; color:var(--accent-cyan); text-decoration:none; font-weight:600">Forgot
                                 password?</a>
                         </div>
                         <div class="input-wrapper">
                             <i class="ph ph-lock"></i>
-                            <input type="password" id="login-password" placeholder="••••••••" required
+                            <input type="password" id="login-password" placeholder="Enter your password" required
                                 autocomplete="current-password" />
                             <button type="button" class="pw-toggle" onclick="togglePw('login-password', this)"
-                                tabindex="-1">
+                                tabindex="-1" title="Toggle password visibility">
                                 <i class="ph ph-eye"></i>
                             </button>
                         </div>
                     </div>
 
-                    <div class="auth-hint" id="login-hint">
-                        <i class="ph ph-info"></i>
-                        <span id="login-hint-text">Demo: aarav@college.edu / student123</span>
+                    <div class="auth-remember-row">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="remember-me" checked>
+                            <span class="custom-checkbox"></span>
+                            <span class="checkbox-text">Keep me signed in on this device</span>
+                        </label>
                     </div>
 
                     <button type="submit" class="btn btn-primary btn-full" id="login-btn">
-                        <span>Sign In</span>
-                        <i class="ph ph-sign-in"></i>
-                    </button>
-
-                    <button type="button" class="btn btn-secondary btn-full quick-fill-btn"
-                        style="margin-top: 10px; font-size: 0.8rem;" onclick="fillDemoCredentials()">
-                        <i class="ph ph-lightning"></i>
-                        <span>Quick Fill Demo Credentials</span>
+                        <span>Sign In to Portal</span>
+                        <i class="ph ph-arrow-right"></i>
                     </button>
                 </form>
 
@@ -171,7 +184,7 @@
                 <form id="register-form" class="auth-form hidden" autocomplete="off"
                     onsubmit="handleRegister(event); return false;">
                     <div class="auth-form-header">
-                        <div class="auth-form-title">Create Account ✨</div>
+                        <div class="auth-form-title">Create Account</div>
                         <div class="auth-form-subtitle" id="register-subtitle">Register as a student</div>
                     </div>
 
@@ -371,6 +384,10 @@
                         <button class="btn-icon" id="predictor-btn" title="Placement Predictor"
                             onclick="openPredictor()">
                             <i class="ph ph-magic-wand"></i>
+                        </button>
+                        <button class="btn-icon" id="live-notes-btn" title="On-Spot Live Notepad"
+                            onclick="openLiveNotesModal()">
+                            <i class="ph ph-note-pencil"></i>
                         </button>
                         <button class="btn-icon" id="theme-toggle-btn" title="Toggle Theme" onclick="toggleTheme()">
                             <i class="ph ph-sun"></i>

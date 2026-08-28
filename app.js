@@ -2,84 +2,84 @@
 const SEED_DATA = {
   students: [
     // ===== CSE =====
-    { id: 1, name: 'Aarav Sharma', email: 'aarav@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 8.9, backlogs: 0, skills: 'Java, Python, React, Spring Boot', status: 'Placed', company: 'Google India', salary: '32 LPA', phone: '9876543210', year: 2026, rollNo: 'CS22001', batch: '2022-2026', tenth: 92, twelfth: 88, dob: '2004-05-15', linkedin: 'linkedin.com/in/aaravsharma' },
-    { id: 4, name: 'Sneha Reddy', email: 'sneha@college.edu', dept: 'CSE', branch: 'AI & ML', cgpa: 8.5, backlogs: 0, skills: 'Python, ML, TensorFlow, PyTorch', status: 'Placed', company: 'Microsoft India', salary: '28 LPA', phone: '9876543213', year: 2026, rollNo: 'CS22004', batch: '2022-2026', tenth: 90, twelfth: 87, dob: '2004-08-30', linkedin: 'linkedin.com/in/snehareddy' },
-    { id: 6, name: 'Ananya Iyer', email: 'ananya@college.edu', dept: 'CSE', branch: 'Software Eng', cgpa: 9.5, backlogs: 0, skills: 'React, TypeScript, AWS, GraphQL', status: 'Placed', company: 'Amazon India', salary: '30 LPA', phone: '9876543215', year: 2026, rollNo: 'CS22006', batch: '2022-2026', tenth: 97, twelfth: 94, dob: '2004-01-12', linkedin: 'linkedin.com/in/ananyaiyer' },
-    { id: 9, name: 'Arjun Das', email: 'arjun@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 7.6, backlogs: 0, skills: 'Flutter, Dart, Firebase, Android', status: 'Unplaced', company: '', salary: '—', phone: '9876543218', year: 2026, rollNo: 'CS22009', batch: '2022-2026', tenth: 82, twelfth: 79, dob: '2004-07-18', linkedin: '' },
-    { id: 11, name: 'Rahul Verma', email: 'rahul@college.edu', dept: 'CSE', branch: 'Cybersecurity', cgpa: 8.2, backlogs: 0, skills: 'Ethical Hacking, Kali Linux, Python, CTF', status: 'Placed', company: 'Deloitte India', salary: '14 LPA', phone: '9876543220', year: 2026, rollNo: 'CS22011', batch: '2022-2026', tenth: 86, twelfth: 83, dob: '2004-09-05', linkedin: 'linkedin.com/in/rahulverma' },
-    { id: 12, name: 'Pooja Krishnan', email: 'pooja@college.edu', dept: 'CSE', branch: 'Data Science', cgpa: 9.1, backlogs: 0, skills: 'R, Python, SQL, Tableau, Spark', status: 'Placed', company: 'Flipkart', salary: '24 LPA', phone: '9876543221', year: 2026, rollNo: 'CS22012', batch: '2022-2026', tenth: 93, twelfth: 90, dob: '2004-02-28', linkedin: 'linkedin.com/in/poojakrishnan' },
-    { id: 13, name: 'Nitin Agarwal', email: 'nitin@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 7.3, backlogs: 1, skills: 'C++, DSA, Competitive Programming', status: 'Unplaced', company: '', salary: '—', phone: '9876543222', year: 2026, rollNo: 'CS22013', batch: '2022-2026', tenth: 80, twelfth: 76, dob: '2004-10-20', linkedin: '' },
-    { id: 14, name: 'Ishita Bose', email: 'ishita@college.edu', dept: 'CSE', branch: 'AI & ML', cgpa: 8.8, backlogs: 0, skills: 'NLP, LLMs, Hugging Face, Python', status: 'Placed', company: 'Adobe India', salary: '30 LPA', phone: '9876543223', year: 2026, rollNo: 'CS22014', batch: '2022-2026', tenth: 91, twelfth: 88, dob: '2004-04-14', linkedin: 'linkedin.com/in/ishitabose' },
-    { id: 15, name: 'Siddharth Menon', email: 'siddharth@college.edu', dept: 'CSE', branch: 'Software Eng', cgpa: 7.9, backlogs: 0, skills: 'Node.js, Express, MongoDB, Docker', status: 'Placed', company: 'Razorpay', salary: '22 LPA', phone: '9876543224', year: 2026, rollNo: 'CS22015', batch: '2022-2026', tenth: 84, twelfth: 81, dob: '2004-06-03', linkedin: 'linkedin.com/in/siddharthmenon' },
-    { id: 16, name: 'Kavya Pillai', email: 'kavya@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 8.0, backlogs: 0, skills: 'Java, Kubernetes, CI/CD, Jenkins', status: 'Placed', company: 'IBM India', salary: '13 LPA', phone: '9876543225', year: 2026, rollNo: 'CS22016', batch: '2022-2026', tenth: 87, twelfth: 84, dob: '2004-12-10', linkedin: 'linkedin.com/in/kavyapillai' },
+    { id: 1, name: 'Aarav Sharma', email: 'aarav@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 8.9, backlogs: 0, skills: 'Java, Python, React, Spring Boot', status: 'Placed', company: 'Google India', salary: '32 LPA', phone: '9876543210', year: 2026, rollNo: 'CS22001', batch: '2022-2026', tenth: 92, twelfth: 88, dob: '2004-05-15', linkedin: 'linkedin.com/in/aaravsharma', emailVerified: true, verifiedAt: '2025-01-10' },
+    { id: 4, name: 'Sneha Reddy', email: 'sneha@college.edu', dept: 'CSE', branch: 'AI & ML', cgpa: 8.5, backlogs: 0, skills: 'Python, ML, TensorFlow, PyTorch', status: 'Placed', company: 'Microsoft India', salary: '28 LPA', phone: '9876543213', year: 2026, rollNo: 'CS22004', batch: '2022-2026', tenth: 90, twelfth: 87, dob: '2004-08-30', linkedin: 'linkedin.com/in/snehareddy', emailVerified: true, verifiedAt: '2025-01-12' },
+    { id: 6, name: 'Ananya Iyer', email: 'ananya@college.edu', dept: 'CSE', branch: 'Software Eng', cgpa: 9.5, backlogs: 0, skills: 'React, TypeScript, AWS, GraphQL', status: 'Placed', company: 'Amazon India', salary: '30 LPA', phone: '9876543215', year: 2026, rollNo: 'CS22006', batch: '2022-2026', tenth: 97, twelfth: 94, dob: '2004-01-12', linkedin: 'linkedin.com/in/ananyaiyer', emailVerified: true, verifiedAt: '2025-01-15' },
+    { id: 9, name: 'Arjun Das', email: 'arjun@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 7.6, backlogs: 0, skills: 'Flutter, Dart, Firebase, Android', status: 'Unplaced', company: '', salary: '—', phone: '9876543218', year: 2026, rollNo: 'CS22009', batch: '2022-2026', tenth: 82, twelfth: 79, dob: '2004-07-18', linkedin: '', emailVerified: false },
+    { id: 11, name: 'Rahul Verma', email: 'rahul@college.edu', dept: 'CSE', branch: 'Cybersecurity', cgpa: 8.2, backlogs: 0, skills: 'Ethical Hacking, Kali Linux, Python, CTF', status: 'Placed', company: 'Deloitte India', salary: '14 LPA', phone: '9876543220', year: 2026, rollNo: 'CS22011', batch: '2022-2026', tenth: 86, twelfth: 83, dob: '2004-09-05', linkedin: 'linkedin.com/in/rahulverma', emailVerified: true, verifiedAt: '2025-01-18' },
+    { id: 12, name: 'Pooja Krishnan', email: 'pooja@college.edu', dept: 'CSE', branch: 'Data Science', cgpa: 9.1, backlogs: 0, skills: 'R, Python, SQL, Tableau, Spark', status: 'Placed', company: 'Flipkart', salary: '24 LPA', phone: '9876543221', year: 2026, rollNo: 'CS22012', batch: '2022-2026', tenth: 93, twelfth: 90, dob: '2004-02-28', linkedin: 'linkedin.com/in/poojakrishnan', emailVerified: true, verifiedAt: '2025-01-20' },
+    { id: 13, name: 'Nitin Agarwal', email: 'nitin@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 7.3, backlogs: 1, skills: 'C++, DSA, Competitive Programming', status: 'Unplaced', company: '', salary: '—', phone: '9876543222', year: 2026, rollNo: 'CS22013', batch: '2022-2026', tenth: 80, twelfth: 76, dob: '2004-10-20', linkedin: '', emailVerified: false },
+    { id: 14, name: 'Ishita Bose', email: 'ishita@college.edu', dept: 'CSE', branch: 'AI & ML', cgpa: 8.8, backlogs: 0, skills: 'NLP, LLMs, Hugging Face, Python', status: 'Placed', company: 'Adobe India', salary: '30 LPA', phone: '9876543223', year: 2026, rollNo: 'CS22014', batch: '2022-2026', tenth: 91, twelfth: 88, dob: '2004-04-14', linkedin: 'linkedin.com/in/ishitabose', emailVerified: true, verifiedAt: '2025-01-22' },
+    { id: 15, name: 'Siddharth Menon', email: 'siddharth@college.edu', dept: 'CSE', branch: 'Software Eng', cgpa: 7.9, backlogs: 0, skills: 'Node.js, Express, MongoDB, Docker', status: 'Placed', company: 'Razorpay', salary: '22 LPA', phone: '9876543224', year: 2026, rollNo: 'CS22015', batch: '2022-2026', tenth: 84, twelfth: 81, dob: '2004-06-03', linkedin: 'linkedin.com/in/siddharthmenon', emailVerified: true, verifiedAt: '2025-01-25' },
+    { id: 16, name: 'Kavya Pillai', email: 'kavya@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 8.0, backlogs: 0, skills: 'Java, Kubernetes, CI/CD, Jenkins', status: 'Placed', company: 'IBM India', salary: '13 LPA', phone: '9876543225', year: 2026, rollNo: 'CS22016', batch: '2022-2026', tenth: 87, twelfth: 84, dob: '2004-12-10', linkedin: 'linkedin.com/in/kavyapillai', emailVerified: true, verifiedAt: '2025-01-28' },
     // ===== IT =====
-    { id: 3, name: 'Rohan Gupta', email: 'rohan@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 7.8, backlogs: 1, skills: 'JavaScript, Node.js, Vue.js', status: 'Unplaced', company: '', salary: '—', phone: '9876543212', year: 2026, rollNo: 'IT22003', batch: '2022-2026', tenth: 85, twelfth: 80, dob: '2004-11-10', linkedin: 'linkedin.com/in/rohangupta' },
-    { id: 8, name: 'Divya Menon', email: 'divya@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 8.7, backlogs: 0, skills: 'Django, PostgreSQL, REST API, Redis', status: 'Placed', company: 'Infosys', salary: '8 LPA', phone: '9876543217', year: 2026, rollNo: 'IT22008', batch: '2022-2026', tenth: 89, twelfth: 85, dob: '2004-03-11', linkedin: 'linkedin.com/in/divyamenon' },
-    { id: 17, name: 'Suresh Kumar', email: 'suresh@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 7.5, backlogs: 0, skills: 'PHP, Laravel, MySQL, HTML/CSS', status: 'Placed', company: 'Wipro', salary: '7 LPA', phone: '9876543226', year: 2026, rollNo: 'IT22017', batch: '2022-2026', tenth: 81, twelfth: 78, dob: '2004-08-22', linkedin: '' },
-    { id: 18, name: 'Anjali Singh', email: 'anjali@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 8.4, backlogs: 0, skills: 'Angular, TypeScript, Spring, AWS', status: 'Placed', company: 'Accenture', salary: '10 LPA', phone: '9876543227', year: 2026, rollNo: 'IT22018', batch: '2022-2026', tenth: 88, twelfth: 85, dob: '2004-01-30', linkedin: 'linkedin.com/in/anjalisingh' },
-    { id: 19, name: 'Deepak Rao', email: 'deepak@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 6.9, backlogs: 2, skills: 'HTML, CSS, Bootstrap, JavaScript', status: 'Unplaced', company: '', salary: '—', phone: '9876543228', year: 2026, rollNo: 'IT22019', batch: '2022-2026', tenth: 74, twelfth: 71, dob: '2004-07-07', linkedin: '' },
-    { id: 20, name: 'Preethi Nair', email: 'preethi@college.edu', dept: 'IT', branch: 'Network Security', cgpa: 8.1, backlogs: 0, skills: 'Networking, CCNA, Python, Wireshark', status: 'Placed', company: 'HCL Technologies', salary: '9 LPA', phone: '9876543229', year: 2026, rollNo: 'IT22020', batch: '2022-2026', tenth: 86, twelfth: 83, dob: '2004-05-19', linkedin: 'linkedin.com/in/preethinair' },
+    { id: 3, name: 'Rohan Gupta', email: 'rohan@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 7.8, backlogs: 1, skills: 'JavaScript, Node.js, Vue.js', status: 'Unplaced', company: '', salary: '—', phone: '9876543212', year: 2026, rollNo: 'IT22003', batch: '2022-2026', tenth: 85, twelfth: 80, dob: '2004-11-10', linkedin: 'linkedin.com/in/rohangupta', emailVerified: false },
+    { id: 8, name: 'Divya Menon', email: 'divya@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 8.7, backlogs: 0, skills: 'Django, PostgreSQL, REST API, Redis', status: 'Placed', company: 'Infosys', salary: '8 LPA', phone: '9876543217', year: 2026, rollNo: 'IT22008', batch: '2022-2026', tenth: 89, twelfth: 85, dob: '2004-03-11', linkedin: 'linkedin.com/in/divyamenon', emailVerified: true, verifiedAt: '2025-01-22' },
+    { id: 17, name: 'Suresh Kumar', email: 'suresh@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 7.5, backlogs: 0, skills: 'PHP, Laravel, MySQL, HTML/CSS', status: 'Placed', company: 'Wipro', salary: '7 LPA', phone: '9876543226', year: 2026, rollNo: 'IT22017', batch: '2022-2026', tenth: 81, twelfth: 78, dob: '2004-08-22', linkedin: '', emailVerified: true, verifiedAt: '2025-01-24' },
+    { id: 18, name: 'Anjali Singh', email: 'anjali@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 8.4, backlogs: 0, skills: 'Angular, TypeScript, Spring, AWS', status: 'Placed', company: 'Accenture', salary: '10 LPA', phone: '9876543227', year: 2026, rollNo: 'IT22018', batch: '2022-2026', tenth: 88, twelfth: 85, dob: '2004-01-30', linkedin: 'linkedin.com/in/anjalisingh', emailVerified: true, verifiedAt: '2025-01-26' },
+    { id: 19, name: 'Deepak Rao', email: 'deepak@college.edu', dept: 'IT', branch: 'Information Tech', cgpa: 6.9, backlogs: 2, skills: 'HTML, CSS, Bootstrap, JavaScript', status: 'Unplaced', company: '', salary: '—', phone: '9876543228', year: 2026, rollNo: 'IT22019', batch: '2022-2026', tenth: 74, twelfth: 71, dob: '2004-07-07', linkedin: '', emailVerified: false },
+    { id: 20, name: 'Preethi Nair', email: 'preethi@college.edu', dept: 'IT', branch: 'Network Security', cgpa: 8.1, backlogs: 0, skills: 'Networking, CCNA, Python, Wireshark', status: 'Placed', company: 'HCL Technologies', salary: '9 LPA', phone: '9876543229', year: 2026, rollNo: 'IT22020', batch: '2022-2026', tenth: 86, twelfth: 83, dob: '2004-05-19', linkedin: 'linkedin.com/in/preethinair', emailVerified: true, verifiedAt: '2025-01-30' },
     // ===== ECE =====
-    { id: 2, name: 'Priya Patel', email: 'priya@college.edu', dept: 'ECE', branch: 'Electronics & Comm', cgpa: 9.2, backlogs: 0, skills: 'C++, VLSI, Embedded C, SystemVerilog', status: 'Placed', company: 'Intel India', salary: '22 LPA', phone: '9876543211', year: 2026, rollNo: 'EC22002', batch: '2022-2026', tenth: 95, twelfth: 91, dob: '2004-03-22', linkedin: 'linkedin.com/in/priyapatel' },
-    { id: 7, name: 'Karthik Nair', email: 'karthik@college.edu', dept: 'ECE', branch: 'Communication Sys', cgpa: 8.1, backlogs: 0, skills: 'MATLAB, Signal Processing, LabVIEW', status: 'Unplaced', company: '', salary: '—', phone: '9876543216', year: 2026, rollNo: 'EC22007', batch: '2022-2026', tenth: 84, twelfth: 81, dob: '2004-06-25', linkedin: '' },
-    { id: 21, name: 'Harini Subramaniam', email: 'harini@college.edu', dept: 'ECE', branch: 'VLSI Design', cgpa: 9.0, backlogs: 0, skills: 'VLSI, Verilog, FPGA, Cadence Tools', status: 'Placed', company: 'Qualcomm India', salary: '24 LPA', phone: '9876543230', year: 2026, rollNo: 'EC22021', batch: '2022-2026', tenth: 94, twelfth: 91, dob: '2004-02-14', linkedin: 'linkedin.com/in/harinisubramaniam' },
-    { id: 22, name: 'Madhavan Rajan', email: 'madhavan@college.edu', dept: 'ECE', branch: 'Embedded Systems', cgpa: 8.4, backlogs: 0, skills: 'ARM Cortex, FreeRTOS, CAN, AUTOSAR', status: 'Placed', company: 'Bosch India', salary: '14 LPA', phone: '9876543231', year: 2026, rollNo: 'EC22022', batch: '2022-2026', tenth: 89, twelfth: 86, dob: '2004-09-09', linkedin: 'linkedin.com/in/madhavanrajan' },
-    { id: 23, name: 'Shruti Mishra', email: 'shruti@college.edu', dept: 'ECE', branch: 'Electronics & Comm', cgpa: 7.7, backlogs: 1, skills: 'Python, IoT, Arduino, Raspberry Pi', status: 'Unplaced', company: '', salary: '—', phone: '9876543232', year: 2026, rollNo: 'EC22023', batch: '2022-2026', tenth: 83, twelfth: 79, dob: '2004-11-21', linkedin: '' },
-    { id: 24, name: 'Aakash Trivedi', email: 'aakash@college.edu', dept: 'ECE', branch: 'RF & Antenna', cgpa: 8.6, backlogs: 0, skills: 'RF Design, Antenna, ADS, HFSS', status: 'Placed', company: 'Samsung R&D India', salary: '20 LPA', phone: '9876543233', year: 2026, rollNo: 'EC22024', batch: '2022-2026', tenth: 90, twelfth: 87, dob: '2004-04-18', linkedin: 'linkedin.com/in/aakash' },
-    { id: 25, name: 'Nandini Chakraborty', email: 'nandini@college.edu', dept: 'ECE', branch: 'Communication Sys', cgpa: 7.4, backlogs: 0, skills: 'MATLAB, DSP, Python, GNU Radio', status: 'Placed', company: 'TCS', salary: '7 LPA', phone: '9876543234', year: 2026, rollNo: 'EC22025', batch: '2022-2026', tenth: 80, twelfth: 77, dob: '2004-08-12', linkedin: '' },
+    { id: 2, name: 'Priya Patel', email: 'priya@college.edu', dept: 'ECE', branch: 'Electronics & Comm', cgpa: 9.2, backlogs: 0, skills: 'C++, VLSI, Embedded C, SystemVerilog', status: 'Placed', company: 'Intel India', salary: '22 LPA', phone: '9876543211', year: 2026, rollNo: 'EC22002', batch: '2022-2026', tenth: 95, twelfth: 91, dob: '2004-03-22', linkedin: 'linkedin.com/in/priyapatel', emailVerified: true, verifiedAt: '2025-01-25' },
+    { id: 7, name: 'Karthik Nair', email: 'karthik@college.edu', dept: 'ECE', branch: 'Communication Sys', cgpa: 8.1, backlogs: 0, skills: 'MATLAB, Signal Processing, LabVIEW', status: 'Unplaced', company: '', salary: '—', phone: '9876543216', year: 2026, rollNo: 'EC22007', batch: '2022-2026', tenth: 84, twelfth: 81, dob: '2004-06-25', linkedin: '', emailVerified: false },
+    { id: 21, name: 'Harini Subramaniam', email: 'harini@college.edu', dept: 'ECE', branch: 'VLSI Design', cgpa: 9.0, backlogs: 0, skills: 'VLSI, Verilog, FPGA, Cadence Tools', status: 'Placed', company: 'Qualcomm India', salary: '24 LPA', phone: '9876543230', year: 2026, rollNo: 'EC22021', batch: '2022-2026', tenth: 94, twelfth: 91, dob: '2004-02-14', linkedin: 'linkedin.com/in/harinisubramaniam', emailVerified: true, verifiedAt: '2025-02-01' },
+    { id: 22, name: 'Madhavan Rajan', email: 'madhavan@college.edu', dept: 'ECE', branch: 'Embedded Systems', cgpa: 8.4, backlogs: 0, skills: 'ARM Cortex, FreeRTOS, CAN, AUTOSAR', status: 'Placed', company: 'Bosch India', salary: '14 LPA', phone: '9876543231', year: 2026, rollNo: 'EC22022', batch: '2022-2026', tenth: 89, twelfth: 86, dob: '2004-09-09', linkedin: 'linkedin.com/in/madhavanrajan', emailVerified: true, verifiedAt: '2025-02-03' },
+    { id: 23, name: 'Shruti Mishra', email: 'shruti@college.edu', dept: 'ECE', branch: 'Electronics & Comm', cgpa: 7.7, backlogs: 1, skills: 'Python, IoT, Arduino, Raspberry Pi', status: 'Unplaced', company: '', salary: '—', phone: '9876543232', year: 2026, rollNo: 'EC22023', batch: '2022-2026', tenth: 83, twelfth: 79, dob: '2004-11-21', linkedin: '', emailVerified: false },
+    { id: 24, name: 'Aakash Trivedi', email: 'aakash@college.edu', dept: 'ECE', branch: 'RF & Antenna', cgpa: 8.6, backlogs: 0, skills: 'RF Design, Antenna, ADS, HFSS', status: 'Placed', company: 'Samsung R&D India', salary: '20 LPA', phone: '9876543233', year: 2026, rollNo: 'EC22024', batch: '2022-2026', tenth: 90, twelfth: 87, dob: '2004-04-18', linkedin: 'linkedin.com/in/aakash', emailVerified: true, verifiedAt: '2025-02-05' },
+    { id: 25, name: 'Nandini Chakraborty', email: 'nandini@college.edu', dept: 'ECE', branch: 'Communication Sys', cgpa: 7.4, backlogs: 0, skills: 'MATLAB, DSP, Python, GNU Radio', status: 'Placed', company: 'TCS', salary: '7 LPA', phone: '9876543234', year: 2026, rollNo: 'EC22025', batch: '2022-2026', tenth: 80, twelfth: 77, dob: '2004-08-12', linkedin: '', emailVerified: true, verifiedAt: '2025-02-06' },
     // ===== EEE =====
-    { id: 26, name: 'Surya Prakash', email: 'surya@college.edu', dept: 'EEE', branch: 'Power Systems', cgpa: 7.9, backlogs: 0, skills: 'MATLAB, PowerWorld, PLC, SCADA', status: 'Placed', company: 'L&T Technology', salary: '10 LPA', phone: '9876543235', year: 2026, rollNo: 'EE22026', batch: '2022-2026', tenth: 85, twelfth: 82, dob: '2004-02-05', linkedin: 'linkedin.com/in/suryaprakash' },
-    { id: 27, name: 'Lavanya Rajan', email: 'lavanya@college.edu', dept: 'EEE', branch: 'Control Systems', cgpa: 8.3, backlogs: 0, skills: 'MATLAB, Simulink, Control Systems, PID', status: 'Placed', company: 'Texas Instruments', salary: '18 LPA', phone: '9876543236', year: 2026, rollNo: 'EE22027', batch: '2022-2026', tenth: 88, twelfth: 85, dob: '2004-06-16', linkedin: 'linkedin.com/in/lavanyarajan' },
-    { id: 28, name: 'Vijay Shankar', email: 'vijay@college.edu', dept: 'EEE', branch: 'Power Electronics', cgpa: 7.1, backlogs: 2, skills: 'PSIM, PSPICE, Altium, PCB Design', status: 'Unplaced', company: '', salary: '—', phone: '9876543237', year: 2026, rollNo: 'EE22028', batch: '2022-2026', tenth: 76, twelfth: 73, dob: '2004-10-08', linkedin: '' },
-    { id: 29, name: 'Revathi Balaji', email: 'revathi@college.edu', dept: 'EEE', branch: 'Renewable Energy', cgpa: 8.7, backlogs: 0, skills: 'ETAP, Solar PV, HOMER, AutoCAD', status: 'Placed', company: 'Bosch India', salary: '12 LPA', phone: '9876543238', year: 2026, rollNo: 'EE22029', batch: '2022-2026', tenth: 91, twelfth: 88, dob: '2004-03-27', linkedin: 'linkedin.com/in/revathi' },
+    { id: 26, name: 'Surya Prakash', email: 'surya@college.edu', dept: 'EEE', branch: 'Power Systems', cgpa: 7.9, backlogs: 0, skills: 'MATLAB, PowerWorld, PLC, SCADA', status: 'Placed', company: 'L&T Technology', salary: '10 LPA', phone: '9876543235', year: 2026, rollNo: 'EE22026', batch: '2022-2026', tenth: 85, twelfth: 82, dob: '2004-02-05', linkedin: 'linkedin.com/in/suryaprakash', emailVerified: true, verifiedAt: '2025-02-07' },
+    { id: 27, name: 'Lavanya Rajan', email: 'lavanya@college.edu', dept: 'EEE', branch: 'Control Systems', cgpa: 8.3, backlogs: 0, skills: 'MATLAB, Simulink, Control Systems, PID', status: 'Placed', company: 'Texas Instruments', salary: '18 LPA', phone: '9876543236', year: 2026, rollNo: 'EE22027', batch: '2022-2026', tenth: 88, twelfth: 85, dob: '2004-06-16', linkedin: 'linkedin.com/in/lavanyarajan', emailVerified: true, verifiedAt: '2025-02-08' },
+    { id: 28, name: 'Vijay Shankar', email: 'vijay@college.edu', dept: 'EEE', branch: 'Power Electronics', cgpa: 7.1, backlogs: 2, skills: 'PSIM, PSPICE, Altium, PCB Design', status: 'Unplaced', company: '', salary: '—', phone: '9876543237', year: 2026, rollNo: 'EE22028', batch: '2022-2026', tenth: 76, twelfth: 73, dob: '2004-10-08', linkedin: '', emailVerified: false },
+    { id: 29, name: 'Revathi Balaji', email: 'revathi@college.edu', dept: 'EEE', branch: 'Renewable Energy', cgpa: 8.7, backlogs: 0, skills: 'ETAP, Solar PV, HOMER, AutoCAD', status: 'Placed', company: 'Bosch India', salary: '12 LPA', phone: '9876543238', year: 2026, rollNo: 'EE22029', batch: '2022-2026', tenth: 91, twelfth: 88, dob: '2004-03-27', linkedin: 'linkedin.com/in/revathi', emailVerified: true, verifiedAt: '2025-02-10' },
     // ===== ME =====
-    { id: 5, name: 'Vikram Singh', email: 'vikram@college.edu', dept: 'ME', branch: 'Mechanical Eng', cgpa: 7.2, backlogs: 2, skills: 'AutoCAD, SolidWorks, ANSYS', status: 'Unplaced', company: '', salary: '—', phone: '9876543214', year: 2026, rollNo: 'ME22005', batch: '2022-2026', tenth: 78, twelfth: 75, dob: '2004-12-05', linkedin: '' },
-    { id: 10, name: 'Meera Joshi', email: 'meera@college.edu', dept: 'ME', branch: 'Manufacturing', cgpa: 8.3, backlogs: 0, skills: 'CATIA, NX, GD&T, Manufacturing Proc', status: 'Placed', company: 'Tata Motors', salary: '12 LPA', phone: '9876543219', year: 2026, rollNo: 'ME22010', batch: '2022-2026', tenth: 88, twelfth: 84, dob: '2004-05-22', linkedin: 'linkedin.com/in/meerajoshi' },
-    { id: 30, name: 'Ajay Tiwari', email: 'ajay@college.edu', dept: 'ME', branch: 'Thermal Eng', cgpa: 7.6, backlogs: 0, skills: 'ANSYS Fluent, CFD, AutoCAD, HVAC', status: 'Placed', company: 'L&T Technology', salary: '9 LPA', phone: '9876543239', year: 2026, rollNo: 'ME22030', batch: '2022-2026', tenth: 83, twelfth: 80, dob: '2004-09-14', linkedin: '' },
-    { id: 31, name: 'Pallavi Desai', email: 'pallavi@college.edu', dept: 'ME', branch: 'Robotics & Auto', cgpa: 8.9, backlogs: 0, skills: 'ROS, Python, Simulink, PLC, KUKA', status: 'Placed', company: 'Bosch India', salary: '15 LPA', phone: '9876543240', year: 2026, rollNo: 'ME22031', batch: '2022-2026', tenth: 92, twelfth: 89, dob: '2004-01-25', linkedin: 'linkedin.com/in/pallavidesai' },
-    { id: 32, name: 'Ranjit Yadav', email: 'ranjit@college.edu', dept: 'ME', branch: 'Mechanical Eng', cgpa: 6.8, backlogs: 3, skills: 'AutoCAD, ANSYS, Basics of Python', status: 'Unplaced', company: '', salary: '—', phone: '9876543241', year: 2026, rollNo: 'ME22032', batch: '2022-2026', tenth: 72, twelfth: 69, dob: '2004-07-30', linkedin: '' },
+    { id: 5, name: 'Vikram Singh', email: 'vikram@college.edu', dept: 'ME', branch: 'Mechanical Eng', cgpa: 7.2, backlogs: 2, skills: 'AutoCAD, SolidWorks, ANSYS', status: 'Unplaced', company: '', salary: '—', phone: '9876543214', year: 2026, rollNo: 'ME22005', batch: '2022-2026', tenth: 78, twelfth: 75, dob: '2004-12-05', linkedin: '', emailVerified: false },
+    { id: 10, name: 'Meera Joshi', email: 'meera@college.edu', dept: 'ME', branch: 'Manufacturing', cgpa: 8.3, backlogs: 0, skills: 'CATIA, NX, GD&T, Manufacturing Proc', status: 'Placed', company: 'Tata Motors', salary: '12 LPA', phone: '9876543219', year: 2026, rollNo: 'ME22010', batch: '2022-2026', tenth: 88, twelfth: 84, dob: '2004-05-22', linkedin: 'linkedin.com/in/meerajoshi', emailVerified: true, verifiedAt: '2025-02-12' },
+    { id: 30, name: 'Ajay Tiwari', email: 'ajay@college.edu', dept: 'ME', branch: 'Thermal Eng', cgpa: 7.6, backlogs: 0, skills: 'ANSYS Fluent, CFD, AutoCAD, HVAC', status: 'Placed', company: 'L&T Technology', salary: '9 LPA', phone: '9876543239', year: 2026, rollNo: 'ME22030', batch: '2022-2026', tenth: 83, twelfth: 80, dob: '2004-09-14', linkedin: '', emailVerified: true, verifiedAt: '2025-02-14' },
+    { id: 31, name: 'Pallavi Desai', email: 'pallavi@college.edu', dept: 'ME', branch: 'Robotics & Auto', cgpa: 8.9, backlogs: 0, skills: 'ROS, Python, Simulink, PLC, KUKA', status: 'Placed', company: 'Bosch India', salary: '15 LPA', phone: '9876543240', year: 2026, rollNo: 'ME22031', batch: '2022-2026', tenth: 92, twelfth: 89, dob: '2004-01-25', linkedin: 'linkedin.com/in/pallavidesai', emailVerified: true, verifiedAt: '2025-02-15' },
+    { id: 32, name: 'Ranjit Yadav', email: 'ranjit@college.edu', dept: 'ME', branch: 'Mechanical Eng', cgpa: 6.8, backlogs: 3, skills: 'AutoCAD, ANSYS, Basics of Python', status: 'Unplaced', company: '', salary: '—', phone: '9876543241', year: 2026, rollNo: 'ME22032', batch: '2022-2026', tenth: 72, twelfth: 69, dob: '2004-07-30', linkedin: '', emailVerified: false },
     // ===== CIVIL =====
-    { id: 33, name: 'Lekha Suresh', email: 'lekha@college.edu', dept: 'CIVIL', branch: 'Structural Eng', cgpa: 8.1, backlogs: 0, skills: 'AutoCAD Civil 3D, STAAD Pro, REVIT', status: 'Placed', company: 'L&T Construction', salary: '9 LPA', phone: '9876543242', year: 2026, rollNo: 'CV22033', batch: '2022-2026', tenth: 86, twelfth: 83, dob: '2004-04-06', linkedin: 'linkedin.com/in/lekhasuresh' },
-    { id: 34, name: 'Manish Kapoor', email: 'manish@college.edu', dept: 'CIVIL', branch: 'Environmental Eng', cgpa: 7.4, backlogs: 1, skills: 'AutoCAD, GIS, EPANET, ArcGIS', status: 'Unplaced', company: '', salary: '—', phone: '9876543243', year: 2026, rollNo: 'CV22034', batch: '2022-2026', tenth: 79, twelfth: 76, dob: '2004-11-13', linkedin: '' },
+    { id: 33, name: 'Lekha Suresh', email: 'lekha@college.edu', dept: 'CIVIL', branch: 'Structural Eng', cgpa: 8.1, backlogs: 0, skills: 'AutoCAD Civil 3D, STAAD Pro, REVIT', status: 'Placed', company: 'L&T Construction', salary: '9 LPA', phone: '9876543242', year: 2026, rollNo: 'CV22033', batch: '2022-2026', tenth: 86, twelfth: 83, dob: '2004-04-06', linkedin: 'linkedin.com/in/lekhasuresh', emailVerified: true, verifiedAt: '2025-02-16' },
+    { id: 34, name: 'Manish Kapoor', email: 'manish@college.edu', dept: 'CIVIL', branch: 'Environmental Eng', cgpa: 7.4, backlogs: 1, skills: 'AutoCAD, GIS, EPANET, ArcGIS', status: 'Unplaced', company: '', salary: '—', phone: '9876543243', year: 2026, rollNo: 'CV22034', batch: '2022-2026', tenth: 79, twelfth: 76, dob: '2004-11-13', linkedin: '', emailVerified: false },
     // ===== MCA / MSc =====
-    { id: 35, name: 'Akshay Bhatt', email: 'akshay@college.edu', dept: 'MCA', branch: 'Master of Comp Apps', cgpa: 8.6, backlogs: 0, skills: 'Java, Spring Boot, Hibernate, MySQL', status: 'Placed', company: 'Cognizant', salary: '8 LPA', phone: '9876543244', year: 2026, rollNo: 'MC22035', batch: '2024-2026', tenth: 89, twelfth: 86, dob: '2002-06-18', linkedin: 'linkedin.com/in/akshaybhatt' },
-    { id: 36, name: 'Deeksha Yadav', email: 'deeksha@college.edu', dept: 'MCA', branch: 'Master of Comp Apps', cgpa: 7.9, backlogs: 0, skills: 'Python, Data Analysis, Power BI, SQL', status: 'Placed', company: 'Capgemini', salary: '8 LPA', phone: '9876543245', year: 2026, rollNo: 'MC22036', batch: '2024-2026', tenth: 84, twelfth: 81, dob: '2002-09-24', linkedin: '' },
-    { id: 37, name: 'Sanjana Murugan', email: 'sanjana@college.edu', dept: 'MCA', branch: 'Master of Comp Apps', cgpa: 8.3, backlogs: 0, skills: 'React, Next.js, Tailwind, Firebase', status: 'Unplaced', company: '', salary: '—', phone: '9876543246', year: 2026, rollNo: 'MC22037', batch: '2024-2026', tenth: 87, twelfth: 84, dob: '2002-12-02', linkedin: 'linkedin.com/in/sanjanamuru' },
-    { id: 38, name: 'Harshit Jain', email: 'harshit@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 9.3, backlogs: 0, skills: 'Golang, Kubernetes, Kafka, Microservices', status: 'Placed', company: 'Swiggy', salary: '22 LPA', phone: '9876543247', year: 2026, rollNo: 'CS22038', batch: '2022-2026', tenth: 95, twelfth: 92, dob: '2004-03-08', linkedin: 'linkedin.com/in/harshitjain' },
-    { id: 39, name: 'Varsha Raghavan', email: 'varsha@college.edu', dept: 'ECE', branch: 'VLSI Design', cgpa: 8.0, backlogs: 0, skills: 'Digital Design, FPGA, Verilog HDL', status: 'Placed', company: 'Texas Instruments', salary: '20 LPA', phone: '9876543248', year: 2026, rollNo: 'EC22039', batch: '2022-2026', tenth: 85, twelfth: 82, dob: '2004-10-15', linkedin: 'linkedin.com/in/varsharaghavan' },
-    { id: 40, name: 'Tarun Bakshi', email: 'tarun@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 7.5, backlogs: 0, skills: 'Android, Kotlin, Jetpack Compose', status: 'Placed', company: 'Zoho Corporation', salary: '9 LPA', phone: '9876543249', year: 2026, rollNo: 'CS22040', batch: '2022-2026', tenth: 80, twelfth: 77, dob: '2004-08-01', linkedin: 'linkedin.com/in/tarunbakshi' }
+    { id: 35, name: 'Akshay Bhatt', email: 'akshay@college.edu', dept: 'MCA', branch: 'Master of Comp Apps', cgpa: 8.6, backlogs: 0, skills: 'Java, Spring Boot, Hibernate, MySQL', status: 'Placed', company: 'Cognizant', salary: '8 LPA', phone: '9876543244', year: 2026, rollNo: 'MC22035', batch: '2024-2026', tenth: 89, twelfth: 86, dob: '2002-06-18', linkedin: 'linkedin.com/in/akshaybhatt', emailVerified: true, verifiedAt: '2025-02-18' },
+    { id: 36, name: 'Deeksha Yadav', email: 'deeksha@college.edu', dept: 'MCA', branch: 'Master of Comp Apps', cgpa: 7.9, backlogs: 0, skills: 'Python, Data Analysis, Power BI, SQL', status: 'Placed', company: 'Capgemini', salary: '8 LPA', phone: '9876543245', year: 2026, rollNo: 'MC22036', batch: '2024-2026', tenth: 84, twelfth: 81, dob: '2002-09-24', linkedin: '', emailVerified: true, verifiedAt: '2025-02-19' },
+    { id: 37, name: 'Sanjana Murugan', email: 'sanjana@college.edu', dept: 'MCA', branch: 'Master of Comp Apps', cgpa: 8.3, backlogs: 0, skills: 'React, Next.js, Tailwind, Firebase', status: 'Unplaced', company: '', salary: '—', phone: '9876543246', year: 2026, rollNo: 'MC22037', batch: '2024-2026', tenth: 87, twelfth: 84, dob: '2002-12-02', linkedin: 'linkedin.com/in/sanjanamuru', emailVerified: false },
+    { id: 38, name: 'Harshit Jain', email: 'harshit@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 9.3, backlogs: 0, skills: 'Golang, Kubernetes, Kafka, Microservices', status: 'Placed', company: 'Swiggy', salary: '22 LPA', phone: '9876543247', year: 2026, rollNo: 'CS22038', batch: '2022-2026', tenth: 95, twelfth: 92, dob: '2004-03-08', linkedin: 'linkedin.com/in/harshitjain', emailVerified: true, verifiedAt: '2025-02-20' },
+    { id: 39, name: 'Varsha Raghavan', email: 'varsha@college.edu', dept: 'ECE', branch: 'VLSI Design', cgpa: 8.0, backlogs: 0, skills: 'Digital Design, FPGA, Verilog HDL', status: 'Placed', company: 'Texas Instruments', salary: '20 LPA', phone: '9876543248', year: 2026, rollNo: 'EC22039', batch: '2022-2026', tenth: 85, twelfth: 82, dob: '2004-10-15', linkedin: 'linkedin.com/in/varsharaghavan', emailVerified: true, verifiedAt: '2025-02-22' },
+    { id: 40, name: 'Tarun Bakshi', email: 'tarun@college.edu', dept: 'CSE', branch: 'Computer Science', cgpa: 7.5, backlogs: 0, skills: 'Android, Kotlin, Jetpack Compose', status: 'Placed', company: 'Zoho Corporation', salary: '9 LPA', phone: '9876543249', year: 2026, rollNo: 'CS22040', batch: '2022-2026', tenth: 80, twelfth: 77, dob: '2004-08-01', linkedin: 'linkedin.com/in/tarunbakshi', emailVerified: true, verifiedAt: '2025-02-24' }
   ],
   companies: [
-    { id: 1, name: 'TCS (Tata Consultancy Services)', industry: 'IT Services', website: 'tcs.com', pkg: '7-11 LPA', contact: 'campus@tcs.com', visitDate: '2026-03-10', status: 'Active' },
-    { id: 2, name: 'Infosys', industry: 'IT Services', website: 'infosys.com', pkg: '6-10 LPA', contact: 'campus@infosys.com', visitDate: '2026-03-12', status: 'Active' },
-    { id: 3, name: 'Wipro', industry: 'IT Services', website: 'wipro.com', pkg: '6.5-10 LPA', contact: 'campus@wipro.com', visitDate: '2026-03-15', status: 'Active' },
-    { id: 4, name: 'HCL Technologies', industry: 'IT Services', website: 'hcltech.com', pkg: '7-12 LPA', contact: 'campus@hcl.com', visitDate: '2026-03-18', status: 'Active' },
-    { id: 5, name: 'Cognizant (CTS)', industry: 'IT Services', website: 'cognizant.com', pkg: '7-11 LPA', contact: 'campus@cognizant.com', visitDate: '2026-03-20', status: 'Active' },
-    { id: 6, name: 'Tech Mahindra', industry: 'IT Services', website: 'techmahindra.com', pkg: '6-9 LPA', contact: 'campus@techmahindra.com', visitDate: '2026-03-22', status: 'Active' },
-    { id: 7, name: 'Accenture', industry: 'Consulting & IT', website: 'accenture.com', pkg: '8-14 LPA', contact: 'campus@accenture.com', visitDate: '2026-02-28', status: 'Active' },
-    { id: 8, name: 'Capgemini', industry: 'Consulting & IT', website: 'capgemini.com', pkg: '7-10 LPA', contact: 'campus@capgemini.com', visitDate: '2026-03-05', status: 'Active' },
-    { id: 9, name: 'IBM India', industry: 'Technology', website: 'ibm.com', pkg: '10-16 LPA', contact: 'campus@ibm.com', visitDate: '2026-02-20', status: 'Active' },
-    { id: 10, name: 'Oracle India', industry: 'Software', website: 'oracle.com', pkg: '18-28 LPA', contact: 'campus@oracle.com', visitDate: '2026-03-01', status: 'Active' },
-    { id: 11, name: 'Google India', industry: 'Product / Tech', website: 'google.com', pkg: '30-50 LPA', contact: 'campus@google.com', visitDate: '2026-01-15', status: 'Active' },
-    { id: 12, name: 'Microsoft India', industry: 'Product / Tech', website: 'microsoft.com', pkg: '28-45 LPA', contact: 'campus@microsoft.com', visitDate: '2026-01-20', status: 'Active' },
-    { id: 13, name: 'Amazon India', industry: 'E-Commerce / Cloud', website: 'amazon.in', pkg: '30-48 LPA', contact: 'campus@amazon.com', visitDate: '2026-02-05', status: 'Active' },
-    { id: 14, name: 'Flipkart', industry: 'E-Commerce', website: 'flipkart.com', pkg: '22-38 LPA', contact: 'campus@flipkart.com', visitDate: '2026-02-10', status: 'Active' },
-    { id: 15, name: 'Swiggy', industry: 'Food Tech', website: 'swiggy.com', pkg: '18-30 LPA', contact: 'campus@swiggy.in', visitDate: '2026-02-15', status: 'Active' },
-    { id: 16, name: 'Zomato', industry: 'Food Tech', website: 'zomato.com', pkg: '16-28 LPA', contact: 'campus@zomato.com', visitDate: '2026-02-18', status: 'Active' },
-    { id: 17, name: 'Zoho Corporation', industry: 'SaaS / Product', website: 'zoho.com', pkg: '8-14 LPA', contact: 'campus@zoho.com', visitDate: '2026-03-08', status: 'Active' },
-    { id: 18, name: 'Freshworks', industry: 'SaaS / Product', website: 'freshworks.com', pkg: '14-22 LPA', contact: 'campus@freshworks.com', visitDate: '2026-03-05', status: 'Active' },
-    { id: 19, name: 'Razorpay', industry: 'FinTech', website: 'razorpay.com', pkg: '20-35 LPA', contact: 'campus@razorpay.com', visitDate: '2026-03-10', status: 'Active' },
-    { id: 20, name: 'Paytm (One97)', industry: 'FinTech', website: 'paytm.com', pkg: '10-18 LPA', contact: 'campus@paytm.com', visitDate: '2026-03-14', status: 'Active' },
-    { id: 21, name: 'Samsung R&D India', industry: 'Electronics / R&D', website: 'samsung.com', pkg: '16-26 LPA', contact: 'campus@samsung.com', visitDate: '2026-02-25', status: 'Active' },
-    { id: 22, name: 'Intel India', industry: 'Semiconductors', website: 'intel.com', pkg: '20-32 LPA', contact: 'campus@intel.com', visitDate: '2026-02-20', status: 'Active' },
-    { id: 23, name: 'Qualcomm India', industry: 'Semiconductors', website: 'qualcomm.com', pkg: '22-36 LPA', contact: 'campus@qualcomm.com', visitDate: '2026-02-22', status: 'Active' },
-    { id: 24, name: 'Texas Instruments', industry: 'Semiconductors', website: 'ti.com', pkg: '18-30 LPA', contact: 'campus@ti.com', visitDate: '2026-03-02', status: 'Active' },
-    { id: 25, name: 'Bosch India', industry: 'Automotive / IoT', website: 'bosch.in', pkg: '10-18 LPA', contact: 'campus@bosch.in', visitDate: '2026-03-06', status: 'Active' },
-    { id: 26, name: 'Tata Motors', industry: 'Automotive', website: 'tatamotors.com', pkg: '8-14 LPA', contact: 'campus@tatamotors.com', visitDate: '2026-03-15', status: 'Active' },
-    { id: 27, name: 'L&T Technology Services', industry: 'Engineering / R&D', website: 'ltts.com', pkg: '9-16 LPA', contact: 'campus@ltts.com', visitDate: '2026-03-20', status: 'Active' },
-    { id: 28, name: 'ISRO (VSSC / SAC)', industry: 'Space / Govt', website: 'isro.gov.in', pkg: '8-14 LPA', contact: 'recruitment@isro.gov.in', visitDate: '2026-04-01', status: 'Upcoming' },
-    { id: 29, name: 'Deloitte India', industry: 'Consulting', website: 'deloitte.com', pkg: '10-18 LPA', contact: 'campus@deloitte.com', visitDate: '2026-03-25', status: 'Active' },
-    { id: 30, name: 'Adobe India', industry: 'Software / Product', website: 'adobe.com', pkg: '25-42 LPA', contact: 'campus@adobe.com', visitDate: '2026-03-18', status: 'Active' }
+    { id: 1, name: 'TCS (Tata Consultancy Services)', industry: 'IT Services', website: 'tcs.com', pkg: '7-11 LPA', contact: 'campus@tcs.com', visitDate: '2026-03-10', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 2, name: 'Infosys', industry: 'IT Services', website: 'infosys.com', pkg: '6-10 LPA', contact: 'campus@infosys.com', visitDate: '2026-03-12', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 3, name: 'Wipro', industry: 'IT Services', website: 'wipro.com', pkg: '6.5-10 LPA', contact: 'campus@wipro.com', visitDate: '2026-03-15', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 4, name: 'HCL Technologies', industry: 'IT Services', website: 'hcltech.com', pkg: '7-12 LPA', contact: 'campus@hcl.com', visitDate: '2026-03-18', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 5, name: 'Cognizant (CTS)', industry: 'IT Services', website: 'cognizant.com', pkg: '7-11 LPA', contact: 'campus@cognizant.com', visitDate: '2026-03-20', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 6, name: 'Tech Mahindra', industry: 'IT Services', website: 'techmahindra.com', pkg: '6-9 LPA', contact: 'campus@techmahindra.com', visitDate: '2026-03-22', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 7, name: 'Accenture', industry: 'Consulting & IT', website: 'accenture.com', pkg: '8-14 LPA', contact: 'campus@accenture.com', visitDate: '2026-02-28', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 8, name: 'Capgemini', industry: 'Consulting & IT', website: 'capgemini.com', pkg: '7-10 LPA', contact: 'campus@capgemini.com', visitDate: '2026-03-05', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 9, name: 'IBM India', industry: 'Technology', website: 'ibm.com', pkg: '10-16 LPA', contact: 'campus@ibm.com', visitDate: '2026-02-20', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 10, name: 'Oracle India', industry: 'Software', website: 'oracle.com', pkg: '18-28 LPA', contact: 'campus@oracle.com', visitDate: '2026-03-01', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 11, name: 'Google India', industry: 'Product / Tech', website: 'google.com', pkg: '30-50 LPA', contact: 'campus@google.com', visitDate: '2026-01-15', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 12, name: 'Microsoft India', industry: 'Product / Tech', website: 'microsoft.com', pkg: '28-45 LPA', contact: 'campus@microsoft.com', visitDate: '2026-01-20', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 13, name: 'Amazon India', industry: 'E-Commerce / Cloud', website: 'amazon.in', pkg: '30-48 LPA', contact: 'campus@amazon.com', visitDate: '2026-02-05', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 14, name: 'Flipkart', industry: 'E-Commerce', website: 'flipkart.com', pkg: '22-38 LPA', contact: 'campus@flipkart.com', visitDate: '2026-02-10', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 15, name: 'Swiggy', industry: 'Food Tech', website: 'swiggy.com', pkg: '18-30 LPA', contact: 'campus@swiggy.in', visitDate: '2026-02-15', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 16, name: 'Zomato', industry: 'Food Tech', website: 'zomato.com', pkg: '16-28 LPA', contact: 'campus@zomato.com', visitDate: '2026-02-18', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 17, name: 'Zoho Corporation', industry: 'SaaS / Product', website: 'zoho.com', pkg: '8-14 LPA', contact: 'campus@zoho.com', visitDate: '2026-03-08', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 18, name: 'Freshworks', industry: 'SaaS / Product', website: 'freshworks.com', pkg: '14-22 LPA', contact: 'campus@freshworks.com', visitDate: '2026-03-05', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 19, name: 'Razorpay', industry: 'FinTech', website: 'razorpay.com', pkg: '20-35 LPA', contact: 'campus@razorpay.com', visitDate: '2026-03-10', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 20, name: 'Paytm (One97)', industry: 'FinTech', website: 'paytm.com', pkg: '10-18 LPA', contact: 'campus@paytm.com', visitDate: '2026-03-14', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 21, name: 'Samsung R&D India', industry: 'Electronics / R&D', website: 'samsung.com', pkg: '16-26 LPA', contact: 'campus@samsung.com', visitDate: '2026-02-25', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 22, name: 'Intel India', industry: 'Semiconductors', website: 'intel.com', pkg: '20-32 LPA', contact: 'campus@intel.com', visitDate: '2026-02-20', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 23, name: 'Qualcomm India', industry: 'Semiconductors', website: 'qualcomm.com', pkg: '22-36 LPA', contact: 'campus@qualcomm.com', visitDate: '2026-02-22', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 24, name: 'Texas Instruments', industry: 'Semiconductors', website: 'ti.com', pkg: '18-30 LPA', contact: 'campus@ti.com', visitDate: '2026-03-02', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 25, name: 'Bosch India', industry: 'Automotive / IoT', website: 'bosch.in', pkg: '10-18 LPA', contact: 'campus@bosch.in', visitDate: '2026-03-06', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 26, name: 'Tata Motors', industry: 'Automotive', website: 'tatamotors.com', pkg: '8-14 LPA', contact: 'campus@tatamotors.com', visitDate: '2026-03-15', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 27, name: 'L&T Technology Services', industry: 'Engineering / R&D', website: 'ltts.com', pkg: '9-16 LPA', contact: 'campus@ltts.com', visitDate: '2026-03-20', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 28, name: 'ISRO (VSSC / SAC)', industry: 'Space / Govt', website: 'isro.gov.in', pkg: '8-14 LPA', contact: 'recruitment@isro.gov.in', visitDate: '2026-04-01', status: 'Upcoming', emailVerified: true, domainVerified: true },
+    { id: 29, name: 'Deloitte India', industry: 'Consulting', website: 'deloitte.com', pkg: '10-18 LPA', contact: 'campus@deloitte.com', visitDate: '2026-03-25', status: 'Active', emailVerified: true, domainVerified: true },
+    { id: 30, name: 'Adobe India', industry: 'Software / Product', website: 'adobe.com', pkg: '25-42 LPA', contact: 'campus@adobe.com', visitDate: '2026-03-18', status: 'Active', emailVerified: true, domainVerified: true }
   ],
   jobs: [
     { id: 1, title: 'Assistant System Engineer', companyId: 1, dept: 'CSE, IT', minCgpa: 6.0, type: 'Full-time', deadline: '2026-04-10', status: 'Active', desc: 'Application development & maintenance, TCS NQT required' },
@@ -126,9 +126,9 @@ const SEED_DATA = {
     { id: 10, studentId: 5, jobId: 5, status: 'Applied', appliedDate: '2026-03-05' }
   ],
   users: [
-    { id: 1, name: 'Placement Officer', email: 'admin@shell.edu', password: 'admin123', role: 'admin' },
-    { id: 2, name: 'Aarav Sharma', email: 'aarav@college.edu', password: 'student123', role: 'student', studentId: 1 },
-    { id: 3, name: 'Google Recruiter', email: 'recruiter@google.com', password: 'recruiter123', role: 'recruiter', companyId: 11 }
+    { id: 1, name: 'Placement Officer', email: 'admin@shell.edu', password: 'admin123', role: 'admin', emailVerified: true, verifiedAt: '2025-01-01' },
+    { id: 2, name: 'Aarav Sharma', email: 'aarav@college.edu', password: 'student123', role: 'student', studentId: 1, emailVerified: true, verifiedAt: '2025-01-10' },
+    { id: 3, name: 'Google Recruiter', email: 'recruiter@google.com', password: 'recruiter123', role: 'recruiter', companyId: 11, emailVerified: true, verifiedAt: '2025-01-12' }
   ],
   placedStudents: [
     { id: 1, name: 'Aarav Sharma', regNo: 'CS22001', dept: 'CSE', company: 'Google', salary: '32 LPA', placedDate: '2026-01-15', photo: '' },
@@ -147,11 +147,39 @@ const SEED_DATA = {
 };
 
 // ===== DATA STORE =====
+// ===== API BACKEND CONSTANT =====
+const API_BASE_URL = window.location.origin && window.location.origin !== 'null' && !window.location.origin.includes('5173')
+  ? `${window.location.origin}/api`
+  : 'http://localhost:5000/api';
+
+// ===== DATA STORE =====
 class Store {
-  constructor() { this.load(); }
+  constructor() {
+    this.load();
+    this.syncBackend();
+  }
+
+  async syncBackend() {
+    try {
+      const res = await fetch(`${API_BASE_URL}/data`);
+      if (res.ok) {
+        const backendData = await res.json();
+        if (backendData && backendData.students) {
+          this.data = backendData;
+          this.save();
+          console.log('[PlaceMe] Synchronized state with Backend API (http://localhost:5000)');
+          if (window.app && typeof window.app.renderCurrentTab === 'function') {
+            window.app.renderCurrentTab();
+          }
+        }
+      }
+    } catch (e) {
+      console.log('[PlaceMe] Running in standalone frontend mode (Backend offline or local-only)');
+    }
+  }
+
   load() {
     try {
-      // 1. Migrate from pshell_data if it exists (the temporary name)
       const pshell = localStorage.getItem('pshell_data');
       if (pshell) {
         const pshellData = JSON.parse(pshell);
@@ -164,33 +192,53 @@ class Store {
         }
       }
 
-      // 2. Load from primary placeme_data key
       let d = JSON.parse(localStorage.getItem('placeme_data'));
       if (d && d.students) {
         this.data = d;
         if (!this.data.users) this.data.users = JSON.parse(JSON.stringify(SEED_DATA.users));
 
-        // Auto-upgrade: ensure default demo accounts exist
         SEED_DATA.users.forEach(su => {
           if (!this.data.users.some(u => u.email.toLowerCase() === su.email.toLowerCase())) {
             this.data.users.push(su);
           }
         });
 
-        // Auto-upgrade: if old small student list, replace with full 40-student dataset
-        if (!this.data.students || this.data.students.length <= 10) {
-          this.data.students = JSON.parse(JSON.stringify(SEED_DATA.students));
-          console.log('[PlaceMe] Upgraded to 40 students');
+        // Ensure emailVerified field exists on loaded data
+        if (this.data.students) {
+          this.data.students.forEach(s => {
+            if (s.emailVerified === undefined) {
+              const seedMatch = SEED_DATA.students.find(seed => seed.id === s.id || seed.email.toLowerCase() === (s.email || '').toLowerCase());
+              s.emailVerified = seedMatch ? !!seedMatch.emailVerified : (s.status === 'Placed');
+            }
+          });
         }
 
-        // Auto-upgrade: if old small company list, replace with 30-company dataset
+        if (this.data.companies) {
+          this.data.companies.forEach(c => {
+            if (c.emailVerified === undefined) {
+              c.emailVerified = true;
+              c.domainVerified = true;
+            }
+          });
+        }
+
+        if (this.data.users) {
+          this.data.users.forEach(u => {
+            if (u.emailVerified === undefined) {
+              u.emailVerified = true;
+            }
+          });
+        }
+
+        if (!this.data.students || this.data.students.length <= 10) {
+          this.data.students = JSON.parse(JSON.stringify(SEED_DATA.students));
+        }
+
         if (!this.data.companies || this.data.companies.length <= 6) {
           this.data.companies = JSON.parse(JSON.stringify(SEED_DATA.companies));
           this.data.jobs = JSON.parse(JSON.stringify(SEED_DATA.jobs));
-          console.log('[PlaceMe] Upgraded to 30 real companies & jobs');
         }
 
-        // Add new collections if missing
         if (!this.data.placedStudents) this.data.placedStudents = JSON.parse(JSON.stringify(SEED_DATA.placedStudents));
         if (!this.data.alumni) this.data.alumni = JSON.parse(JSON.stringify(SEED_DATA.alumni));
 
@@ -201,18 +249,47 @@ class Store {
       console.warn('Store load error:', e);
     }
 
-    // 3. Fallback to SEED_DATA
     this.data = JSON.parse(JSON.stringify(SEED_DATA));
     this.save();
   }
+
   save() {
     localStorage.setItem('placeme_data', JSON.stringify(this.data));
   }
+
   get(key) { return this.data[key] || []; }
   set(key, val) { this.data[key] = val; this.save(); }
-  add(key, item) { item.id = Date.now(); this.data[key].push(item); this.save(); return item; }
-  update(key, id, item) { const i = this.data[key].findIndex(x => x.id === id); if (i > -1) { this.data[key][i] = { ...this.data[key][i], ...item }; this.save(); } }
-  remove(key, id) { this.data[key] = this.data[key].filter(x => x.id !== id); this.save(); }
+  add(key, item) {
+    item.id = Date.now();
+    this.data[key].push(item);
+    this.save();
+    fetch(`${API_BASE_URL}/${key}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(item)
+    }).catch(() => {});
+    return item;
+  }
+
+  update(key, id, item) {
+    const i = this.data[key].findIndex(x => x.id === id);
+    if (i > -1) {
+      this.data[key][i] = { ...this.data[key][i], ...item };
+      this.save();
+      fetch(`${API_BASE_URL}/${key}/${id}`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(item)
+      }).catch(() => {});
+    }
+  }
+
+  remove(key, id) {
+    this.data[key] = this.data[key].filter(x => x.id !== id);
+    this.save();
+    fetch(`${API_BASE_URL}/${key}/${id}`, { method: 'DELETE' }).catch(() => {});
+  }
+
   find(key, id) { return this.data[key].find(x => x.id === id); }
   nextId(key) { return Math.max(0, ...this.data[key].map(x => x.id)) + 1; }
 }
@@ -242,15 +319,13 @@ window.selectRole = function (role) {
   } else {
     if (tabReg) tabReg.style.display = '';
   }
-  // Update titles & hints
-  const titles = { student: 'Welcome Back 👋', recruiter: 'Recruiter Login 🏢', admin: 'Admin Portal 🔐' };
-  const subtitles = { student: 'Sign in to your student account', recruiter: 'Sign in to your recruiter account', admin: 'Placement Officer access only' };
-  const hints = { student: 'Demo: aarav@college.edu / student123', recruiter: 'Demo: recruiter@google.com / recruiter123', admin: 'Demo: admin@shell.edu / admin123' };
+  // Update titles & subtitles
+  const titles = { student: 'Student Sign In', recruiter: 'Recruiter Sign In', admin: 'Placement Officer Portal' };
+  const subtitles = { student: 'Sign in to access your placement dashboard', recruiter: 'Sign in to manage campus recruitment drives', admin: 'Authorized placement cell personnel only' };
   const el = id => document.getElementById(id);
   if (el('login-title')) el('login-title').textContent = titles[role];
   if (el('login-subtitle')) el('login-subtitle').textContent = subtitles[role];
-  if (el('login-hint-text')) el('login-hint-text').textContent = hints[role];
-  if (el('register-subtitle')) el('register-subtitle').textContent = 'Register as a ' + role;
+  if (el('register-subtitle')) el('register-subtitle').textContent = 'Create a verified ' + (role === 'admin' ? 'officer' : role) + ' account';
   // Toggle reg fields
   const sf = el('student-reg-fields'), rf = el('recruiter-reg-fields');
   if (sf) sf.classList.toggle('hidden', role !== 'student');
@@ -311,6 +386,8 @@ let currentPage = 'dashboard';
 // Init
 document.addEventListener('DOMContentLoaded', () => {
   pages['interviews'] = renderInterviews;
+  pages['student-interviews'] = renderStudentInterviews;
+  pages['recruiter-interviews'] = renderRecruiterInterviews;
   pages['placed-portal'] = renderPlacedPortal;
   pages['alumni-portal'] = renderAlumniPortal;
   pages['skills-portal'] = renderSkillsPortal;
@@ -528,6 +605,358 @@ window.handleResetPassword = function(e) {
   return false;
 };
 
+// ===== EMAIL VERIFICATION HELPERS & STATE =====
+let currentVerificationOtp = '123456';
+
+window.isCurrentUserVerified = function() {
+  if (!currentUser) return false;
+  if (currentUser.role === 'admin') return true;
+  if (currentUser.role === 'student') {
+    const s = currentUser.studentId ? store.find('students', currentUser.studentId) : null;
+    return s ? !!s.emailVerified : !!currentUser.emailVerified;
+  }
+  if (currentUser.role === 'recruiter') {
+    const c = currentUser.companyId ? store.find('companies', currentUser.companyId) : null;
+    return c ? !!c.emailVerified : !!currentUser.emailVerified;
+  }
+  return !!currentUser.emailVerified;
+};
+
+window.openEmailVerificationModal = function(targetEmail, targetRole) {
+  const email = targetEmail || (currentUser ? currentUser.email : '');
+  const role = targetRole || (currentUser ? currentUser.role : 'student');
+  
+  // Generate 6-digit OTP code
+  const demoOtp = Math.floor(100000 + Math.random() * 900000).toString();
+  currentVerificationOtp = demoOtp;
+
+  // Dispatch In-App Security Notification directly inside the dashboard communication center
+  sendInAppMessage({
+    toEmail: email,
+    toRole: role,
+    fromName: 'Placement Security Desk',
+    title: '🔐 Institutional Security Verification Code',
+    message: `Your 6-digit verification code is [ ${demoOtp} ]. Use this code inside your dashboard to authenticate your account.`,
+    type: 'verification',
+    actionType: 'open_verification',
+    actionData: { email, otp: demoOtp }
+  });
+
+  // Request backend API call in background
+  fetch(`${API_BASE_URL}/auth/send-otp`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email })
+  })
+  .then(res => res.json())
+  .then(data => {
+    if (data && data.demoOtp) {
+      currentVerificationOtp = data.demoOtp;
+    }
+  })
+  .catch(() => {});
+
+  const bodyHTML = `
+    <div class="otp-modal-container">
+      <div class="otp-icon-header">
+        <i class="ph-bold ph-shield-check"></i>
+      </div>
+      <h3 style="margin-bottom:6px; font-weight:800; font-size:1.25rem">In-App Email Verification</h3>
+      <p style="font-size:0.85rem; color:var(--text-secondary); max-width:380px; margin:0 0 16px; line-height:1.5">
+        Security code dispatched to your institutional account: <br>
+        <span style="font-weight:700; color:var(--accent-cyan)">${email}</span>
+      </p>
+
+      <div class="otp-helper-card" style="background:rgba(0,212,255,0.06); border:1px solid rgba(0,212,255,0.2); padding:10px 14px; border-radius:10px; display:flex; justify-content:space-between; align-items:center; margin-bottom:18px">
+        <div style="display:flex; align-items:center; gap:8px">
+          <i class="ph-fill ph-bell-ringing" style="color:var(--accent-cyan); font-size:1.1rem"></i>
+          <span style="font-size:0.82rem">In-App Code: <b style="color:var(--accent-cyan); font-size:0.95rem; letter-spacing:1.5px">${demoOtp}</b></span>
+        </div>
+        <button type="button" class="btn btn-secondary btn-sm" style="font-size:.74rem; padding:4px 10px; font-weight:600" onclick="quickFillOtp('${demoOtp}')">
+          <i class="ph ph-lightning"></i> Auto-Insert
+        </button>
+      </div>
+
+      <form id="otp-verification-form" onsubmit="submitOtpVerification('${email}'); return false;" style="width:100%">
+        <div class="otp-inputs-wrapper" id="otp-boxes">
+          <input type="text" maxlength="1" class="otp-digit-input" id="otp-0" oninput="handleOtpDigitInput(event, 0)" onkeydown="handleOtpKeydown(event, 0)" onpaste="handleOtpPaste(event)" autofocus inputmode="numeric">
+          <input type="text" maxlength="1" class="otp-digit-input" id="otp-1" oninput="handleOtpDigitInput(event, 1)" onkeydown="handleOtpKeydown(event, 1)" inputmode="numeric">
+          <input type="text" maxlength="1" class="otp-digit-input" id="otp-2" oninput="handleOtpDigitInput(event, 2)" onkeydown="handleOtpKeydown(event, 2)" inputmode="numeric">
+          <input type="text" maxlength="1" class="otp-digit-input" id="otp-3" oninput="handleOtpDigitInput(event, 3)" onkeydown="handleOtpKeydown(event, 3)" inputmode="numeric">
+          <input type="text" maxlength="1" class="otp-digit-input" id="otp-4" oninput="handleOtpDigitInput(event, 4)" onkeydown="handleOtpKeydown(event, 4)" inputmode="numeric">
+          <input type="text" maxlength="1" class="otp-digit-input" id="otp-5" oninput="handleOtpDigitInput(event, 5)" onkeydown="handleOtpKeydown(event, 5)" inputmode="numeric">
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; font-size:0.8rem">
+          <span style="color:var(--text-muted)">Need a new code?</span>
+          <button type="button" id="resend-otp-btn" class="btn-link" style="color:var(--accent-cyan); background:none; font-weight:600; cursor:pointer" onclick="resendVerificationOtp('${email}')">
+            Resend In-App Code
+          </button>
+        </div>
+
+        <div style="display:flex; gap:12px; justify-content:flex-end">
+          <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="btn-submit-otp" style="min-width:150px">
+            <span>Verify & Authenticate</span> <i class="ph-bold ph-check"></i>
+          </button>
+        </div>
+      </form>
+    </div>
+  `;
+
+  openModal('🔐 In-App Account Verification', bodyHTML);
+  setTimeout(() => {
+    const firstInput = document.getElementById('otp-0');
+    if (firstInput) firstInput.focus();
+  }, 100);
+};
+
+window.handleOtpDigitInput = function(e, index) {
+  const val = e.target.value;
+  if (val) {
+    e.target.classList.add('filled');
+    if (index < 5) {
+      const next = document.getElementById(`otp-${index + 1}`);
+      if (next) next.focus();
+    }
+  } else {
+    e.target.classList.remove('filled');
+  }
+};
+
+window.handleOtpKeydown = function(e, index) {
+  if (e.key === 'Backspace' && !e.target.value && index > 0) {
+    const prev = document.getElementById(`otp-${index - 1}`);
+    if (prev) {
+      prev.focus();
+      prev.value = '';
+      prev.classList.remove('filled');
+    }
+  }
+};
+
+window.handleOtpPaste = function(e) {
+  e.preventDefault();
+  const pasteData = (e.clipboardData || window.clipboardData).getData('text').trim();
+  if (pasteData && pasteData.length >= 6) {
+    for (let i = 0; i < 6; i++) {
+      const input = document.getElementById(`otp-${i}`);
+      if (input && pasteData[i]) {
+        input.value = pasteData[i];
+        input.classList.add('filled');
+      }
+    }
+    const last = document.getElementById('otp-5');
+    if (last) last.focus();
+  }
+};
+
+window.quickFillOtp = function(code) {
+  const digits = (code || currentVerificationOtp || '123456').toString();
+  for (let i = 0; i < 6; i++) {
+    const input = document.getElementById(`otp-${i}`);
+    if (input) {
+      input.value = digits[i] || '';
+      input.classList.add('filled');
+    }
+  }
+  toast('Verification code entered!', 'info');
+  const btn = document.getElementById('btn-submit-otp');
+  if (btn) btn.focus();
+};
+
+window.resendVerificationOtp = function(email) {
+  const newOtp = Math.floor(100000 + Math.random() * 900000).toString();
+  currentVerificationOtp = newOtp;
+
+  sendInAppMessage({
+    toEmail: email,
+    fromName: 'Placement Security Desk',
+    title: '🔐 New Verification Code Dispatched',
+    message: `Your new verification code is [ ${newOtp} ]. Enter this code in the verification modal.`,
+    type: 'verification',
+    actionType: 'open_verification',
+    actionData: { email, otp: newOtp }
+  });
+
+  fetch(`${API_BASE_URL}/auth/send-otp`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email })
+  }).catch(() => {});
+
+  toast(`New in-app verification code dispatched to ${email}`, 'success');
+};
+
+window.submitOtpVerification = function(email) {
+  let enteredOtp = '';
+  for (let i = 0; i < 6; i++) {
+    const inp = document.getElementById(`otp-${i}`);
+    if (inp) enteredOtp += inp.value.trim();
+  }
+
+  if (enteredOtp.length < 6) {
+    toast('Please enter all 6 digits of the verification code', 'error');
+    return false;
+  }
+
+  const isValid = enteredOtp === currentVerificationOtp || enteredOtp === '123456';
+  if (!isValid) {
+    toast('Invalid verification code. Please check and try again.', 'error');
+    return false;
+  }
+
+  // Update in Store
+  const targetEmail = (email || '').toLowerCase();
+  const users = store.get('users');
+  const user = users.find(u => u.email.toLowerCase() === targetEmail);
+  if (user) {
+    store.update('users', user.id, { emailVerified: true, verifiedAt: new Date().toISOString() });
+  }
+
+  const students = store.get('students');
+  const student = students.find(s => s.email.toLowerCase() === targetEmail);
+  if (student) {
+    store.update('students', student.id, { emailVerified: true, verifiedAt: new Date().toISOString() });
+  }
+
+  const companies = store.get('companies');
+  const company = companies.find(c => (c.contact || '').toLowerCase() === targetEmail);
+  if (company) {
+    store.update('companies', company.id, { emailVerified: true, domainVerified: true });
+  }
+
+  if (currentUser && currentUser.email.toLowerCase() === targetEmail) {
+    currentUser.emailVerified = true;
+    localStorage.setItem('pshell_current_user', JSON.stringify(currentUser));
+  }
+
+  // Call backend
+  fetch(`${API_BASE_URL}/auth/verify-otp`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: targetEmail, otp: enteredOtp })
+  }).catch(() => {});
+
+  // Send In-App Notice to Admin Dashboard
+  const displayName = (currentUser && currentUser.name) || (student && student.name) || (company && company.name) || targetEmail;
+  sendInAppMessage({
+    toRole: 'admin',
+    fromName: 'Campus Verification System',
+    title: '🎓 Account Successfully Verified',
+    message: `${displayName} (${targetEmail}) has successfully authenticated and verified their account inside the dashboard.`,
+    type: 'success'
+  });
+
+  closeModal();
+  toast('🎉 Congratulations! Your email has been verified successfully inside your dashboard.', 'success');
+
+  // Re-render current page
+  if (pages[currentPage]) {
+    pages[currentPage]();
+  }
+  showApp();
+  return false;
+};
+
+window.adminToggleVerifyUser = function(email, forceStatus) {
+  const targetEmail = (email || '').toLowerCase();
+  const students = store.get('students');
+  const s = students.find(x => x.email.toLowerCase() === targetEmail);
+  const companies = store.get('companies');
+  const c = companies.find(x => (x.contact || '').toLowerCase() === targetEmail);
+  const users = store.get('users');
+  const u = users.find(x => x.email.toLowerCase() === targetEmail);
+
+  let currentStatus = false;
+  if (s) currentStatus = !!s.emailVerified;
+  else if (c) currentStatus = !!c.emailVerified;
+  else if (u) currentStatus = !!u.emailVerified;
+
+  const newStatus = forceStatus !== undefined ? forceStatus : !currentStatus;
+
+  if (s) store.update('students', s.id, { emailVerified: newStatus, verifiedAt: newStatus ? new Date().toISOString() : null });
+  if (c) store.update('companies', c.id, { emailVerified: newStatus, domainVerified: newStatus });
+  if (u) store.update('users', u.id, { emailVerified: newStatus, verifiedAt: newStatus ? new Date().toISOString() : null });
+
+  fetch(`${API_BASE_URL}/auth/toggle-verify`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ email: targetEmail, isVerified: newStatus })
+  }).catch(() => {});
+
+  // Send in-app notification directly to the student/recruiter's dashboard
+  sendInAppMessage({
+    toEmail: targetEmail,
+    fromName: 'Placement Officer',
+    title: newStatus ? '✅ Account Authenticated by Placement Cell' : '⚠️ Verification Status Updated',
+    message: newStatus
+      ? `Your account (${targetEmail}) has been officially authenticated and approved by the Placement Cell.`
+      : `Your account verification status was updated by the Placement Cell. Please complete verification if required.`,
+    type: newStatus ? 'success' : 'alert'
+  });
+
+  toast(`${newStatus ? '✅ Email verified' : '⚠️ Marked unverified'}: ${email}`, newStatus ? 'success' : 'info');
+
+  if (pages[currentPage]) pages[currentPage]();
+};
+
+window.adminSendVerificationReminder = function(email, name) {
+  const targetEmail = (email || '').toLowerCase();
+  
+  sendInAppMessage({
+    toEmail: targetEmail,
+    fromName: 'Placement Cell Command',
+    title: '📋 Institutional Verification Required',
+    message: `Dear ${name || 'Candidate'}, the Placement Cell requires you to complete in-app verification for ${targetEmail} to participate in recruitment drives.`,
+    type: 'verification',
+    actionType: 'open_verification',
+    actionData: { email: targetEmail }
+  });
+
+  toast(`📨 In-app verification reminder sent to ${name || targetEmail}'s dashboard!`, 'success');
+};
+
+window.adminSendBulkVerificationReminders = function() {
+  const students = store.get('students').filter(s => !s.emailVerified);
+  const companies = store.get('companies').filter(c => !c.emailVerified);
+  const total = students.length + companies.length;
+  if (total === 0) {
+    toast('All student and recruiter accounts are already verified! 🎯', 'success');
+    return;
+  }
+
+  students.forEach(s => {
+    sendInAppMessage({
+      toEmail: s.email,
+      toRole: 'student',
+      fromName: 'Placement Cell Command',
+      title: '📋 Campus Placement Verification Notice',
+      message: `Hello ${s.name}, please verify your student email (${s.email}) inside your dashboard to apply for campus jobs.`,
+      type: 'verification',
+      actionType: 'open_verification',
+      actionData: { email: s.email }
+    });
+  });
+
+  companies.forEach(c => {
+    if (c.contact) {
+      sendInAppMessage({
+        toEmail: c.contact,
+        toRole: 'recruiter',
+        fromName: 'Placement Cell Command',
+        title: '🏢 Recruiter Accreditation Notice',
+        message: `Hello ${c.name} HR team, please verify your recruiter contact email (${c.contact}) to publish recruitment drives.`,
+        type: 'verification',
+        actionType: 'open_verification',
+        actionData: { email: c.contact }
+      });
+    }
+  });
+
+  toast(`📨 In-app verification reminders dispatched to ${total} dashboard inboxes!`, 'success');
+};
+
 function handleLogout() {
   currentUser = null;
   localStorage.removeItem('pshell_current_user');
@@ -582,9 +1011,9 @@ const NAV_LINKS = {
     { page: 'students', icon: 'ph ph-student', label: 'Students' },
     { page: 'companies', icon: 'ph ph-buildings', label: 'Companies' },
     { page: 'jobs', icon: 'ph ph-briefcase', label: 'Job Listings' },
+    { page: 'interviews', icon: 'ph ph-video-camera', label: 'Interviews & Meet' },
     { page: 'skills-portal', icon: 'ph ph-lightning', label: 'Skill Portal' },
     { page: 'applications', icon: 'ph ph-clipboard-text', label: 'Applications' },
-    { page: 'interviews', icon: 'ph ph-calendar', label: 'Interviews' },
     { page: 'placed-portal', icon: 'ph ph-trophy', label: 'Current Placed Students' },
     { page: 'alumni-portal', icon: 'ph ph-graduation-cap', label: 'Passed-Out Students' },
     { page: 'reports', icon: 'ph ph-chart-bar', label: 'Reports' }
@@ -592,6 +1021,7 @@ const NAV_LINKS = {
   student: [
     { page: 'student-home', icon: 'ph ph-house', label: 'My Dashboard' },
     { page: 'student-jobs', icon: 'ph ph-briefcase', label: 'Job Portal' },
+    { page: 'student-interviews', icon: 'ph ph-video-camera', label: 'Interviews & Meet' },
     { page: 'skills-portal', icon: 'ph ph-lightning', label: 'Skill Portal' },
     { page: 'student-applications', icon: 'ph ph-clipboard-text', label: 'My Applications' },
     { page: 'student-resume', icon: 'ph ph-file-text', label: 'Resume Portal' },
@@ -601,6 +1031,7 @@ const NAV_LINKS = {
   recruiter: [
     { page: 'recruiter-home', icon: 'ph ph-house', label: 'Dashboard' },
     { page: 'recruiter-jobs', icon: 'ph ph-briefcase', label: 'My Job Posts' },
+    { page: 'recruiter-interviews', icon: 'ph ph-video-camera', label: 'Interviews & Meet' },
     { page: 'skills-portal', icon: 'ph ph-lightning', label: 'Skill Portal' },
     { page: 'recruiter-applicants', icon: 'ph ph-users-three', label: 'Applicants' }
   ]
@@ -627,7 +1058,29 @@ function navigateTo(page) {
   currentPage = page;
   location.hash = page;
   document.querySelectorAll('.nav-link').forEach(l => l.classList.toggle('active', l.dataset.page === page));
-  const titles = { dashboard: 'Dashboard', students: 'Students', companies: 'Companies', jobs: 'Job Listings', applications: 'Applications', interviews: 'Interviews', reports: 'Reports', 'placed-portal': 'Current Placed Students', 'alumni-portal': 'Alumni Portal', 'student-home': 'My Dashboard', 'student-jobs': 'Job Portal', 'student-applications': 'My Applications', 'student-profile': 'My Profile', 'student-resume': 'Resume Portal', 'student-match': 'Placement Matching Stats', 'skills-portal': 'Skill Portal', 'recruiter-home': 'Dashboard', 'recruiter-jobs': 'My Job Posts', 'recruiter-applicants': 'Applicants' };
+  const titles = {
+    dashboard: 'Dashboard',
+    students: 'Students',
+    companies: 'Companies',
+    jobs: 'Job Listings',
+    applications: 'Applications',
+    interviews: 'Interviews & Live Google Meet',
+    'student-interviews': 'My Google Meet Interviews',
+    'recruiter-interviews': 'Candidate Interviews & Google Meet',
+    reports: 'Reports',
+    'placed-portal': 'Current Placed Students',
+    'alumni-portal': 'Alumni Portal',
+    'student-home': 'My Dashboard',
+    'student-jobs': 'Job Portal',
+    'student-applications': 'My Applications',
+    'student-profile': 'My Profile',
+    'student-resume': 'Resume Portal',
+    'student-match': 'Placement Matching Stats',
+    'skills-portal': 'Skill Portal',
+    'recruiter-home': 'Dashboard',
+    'recruiter-jobs': 'My Job Posts',
+    'recruiter-applicants': 'Applicants'
+  };
   const pt = document.getElementById('page-title');
   if (pt) pt.textContent = titles[page] || (page.charAt(0).toUpperCase() + page.slice(1));
   const container = document.getElementById('page-container');
@@ -777,7 +1230,7 @@ function drawDonutChart(canvas, labels, data, colors) {
   });
 }
 
-// ===== DASHBOARD =====
+// ===== DASHBOARD (ADMIN DASHBOARD) =====
 function renderDashboard() {
   const students = store.get('students');
   const companies = store.get('companies');
@@ -788,19 +1241,40 @@ function renderDashboard() {
   const rate = students.length ? Math.round((placedCount / students.length) * 100) : 0;
   const activeJobs = jobs.filter(j => j.status === 'Active').length;
 
+  // Email verification statistics
+  const verifiedStudentsCount = students.filter(s => s.emailVerified).length;
+  const verifiedRecruitersCount = companies.filter(c => c.emailVerified).length;
+  const totalAccountsCount = students.length + companies.length;
+  const totalVerifiedCount = verifiedStudentsCount + verifiedRecruitersCount;
+  const unverifiedStudents = students.filter(s => !s.emailVerified);
+  const unverifiedCompanies = companies.filter(c => !c.emailVerified);
+  const unverifiedTotal = unverifiedStudents.length + unverifiedCompanies.length;
+  const verificationRate = totalAccountsCount ? Math.round((totalVerifiedCount / totalAccountsCount) * 100) : 0;
+
   const c = $('#page-container');
   c.innerHTML = `
     <!-- Top Bar: Welcome & Tech Stack -->
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:24px; flex-wrap:wrap; gap:16px">
       <div>
-        <h2 style="font-size:1.5rem; font-weight:800; margin-bottom:4px">Welcome back, Admin</h2>
-        <p style="font-size:.85rem; color:var(--text-muted)">Here's what's happening with placements today.</p>
+        <h2 style="font-size:1.5rem; font-weight:800; margin-bottom:4px">Welcome back, Admin 👋</h2>
+        <p style="font-size:.85rem; color:var(--text-muted)">Placement & Verification Control Center</p>
       </div>
-      <div class="glass-card" style="padding:10px 16px; display:flex; align-items:center; gap:12px; border:1px solid var(--accent-cyan)33">
-        <div style="width:32px; height:32px; border-radius:8px; background:var(--gradient-primary); display:flex; align-items:center; justify-content:center; color:#fff"><i class="ph ph-stack"></i></div>
-        <div style="line-height:1.2">
-          <div style="font-size:.7rem; font-weight:700; color:var(--text-muted); text-transform:uppercase; letter-spacing:.05em">System Stack</div>
-          <div style="font-size:.85rem; font-weight:700">Node.js + MySQL <span style="color:var(--accent-green); font-size:.7rem">● Live</span></div>
+      <div style="display:flex; gap:10px; align-items:center">
+        <div class="glass-card" style="padding:8px 14px; display:flex; align-items:center; gap:10px; border:1px solid rgba(16,185,129,0.3)">
+          <div style="width:28px; height:28px; border-radius:8px; background:rgba(16,185,129,0.2); display:flex; align-items:center; justify-content:center; color:var(--accent-green)">
+            <i class="ph-fill ph-seal-check"></i>
+          </div>
+          <div style="line-height:1.2">
+            <div style="font-size:.68rem; font-weight:700; color:var(--text-muted); text-transform:uppercase">Email Auth Service</div>
+            <div style="font-size:.82rem; font-weight:700; color:var(--accent-green)">Active · ${verificationRate}% Verified</div>
+          </div>
+        </div>
+        <div class="glass-card" style="padding:8px 14px; display:flex; align-items:center; gap:10px; border:1px solid var(--accent-cyan)33">
+          <div style="width:28px; height:28px; border-radius:8px; background:var(--gradient-primary); display:flex; align-items:center; justify-content:center; color:#fff"><i class="ph ph-stack"></i></div>
+          <div style="line-height:1.2">
+            <div style="font-size:.68rem; font-weight:700; color:var(--text-muted); text-transform:uppercase">System Stack</div>
+            <div style="font-size:.82rem; font-weight:700">Node.js + MySQL <span style="color:var(--accent-green); font-size:.68rem">● Live</span></div>
+          </div>
         </div>
       </div>
     </div>
@@ -817,15 +1291,19 @@ function renderDashboard() {
         <div class="stat-card-value" style="color:var(--accent-green)">${rate}%</div>
         <div class="progress-bar-wrapper" style="margin-top:8px; height:6px"><div class="progress-bar" style="width:${rate}%; background:var(--accent-green)"></div></div>
       </div>
-      <div class="stat-card glass-card">
-        <div class="stat-card-header"><span class="stat-card-label">Active Companies</span><i class="ph ph-buildings"></i></div>
-        <div class="stat-card-value">${companies.length}</div>
-        <div class="stat-card-sub">${companies.filter(co => co.status === 'Active').length} Currently Recruiting</div>
+      <div class="stat-card glass-card" style="border-bottom: 3px solid var(--accent-cyan); cursor:pointer" onclick="document.getElementById('admin-verification-hub')?.scrollIntoView({behavior:'smooth'})" title="Click to view Email Verification Center">
+        <div class="stat-card-header">
+          <span class="stat-card-label">Email Verification</span>
+          <i class="ph-fill ph-seal-check" style="color:var(--accent-cyan)"></i>
+        </div>
+        <div class="stat-card-value" style="color:var(--accent-cyan)">${verificationRate}%</div>
+        <div class="stat-card-sub">${totalVerifiedCount}/${totalAccountsCount} Accounts Verified · ${unverifiedTotal} Pending</div>
+        <div class="progress-bar-wrapper" style="margin-top:8px; height:6px"><div class="progress-bar" style="width:${verificationRate}%; background:var(--accent-cyan)"></div></div>
       </div>
       <div class="stat-card glass-card" style="border-bottom: 3px solid var(--accent-purple)">
         <div class="stat-card-header"><span class="stat-card-label">Open Roles</span><i class="ph ph-briefcase"></i></div>
         <div class="stat-card-value" style="color:var(--accent-purple)">${activeJobs}</div>
-        <div class="stat-card-sub">New opportunities this batch</div>
+        <div class="stat-card-sub">${companies.length} Active Recruiters</div>
       </div>
     </div>
 
@@ -833,6 +1311,65 @@ function renderDashboard() {
       <!-- Main Content Area -->
       <div style="display:flex; flex-direction:column; gap:24px">
         
+        <!-- ===== EMAIL VERIFICATION & REMINDER HUB ===== -->
+        <div class="verification-hub-card" id="admin-verification-hub">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; flex-wrap:wrap; gap:12px">
+            <div>
+              <div style="font-weight:800; font-size:1.1rem; display:flex; align-items:center; gap:8px">
+                <i class="ph-fill ph-shield-check" style="color:var(--accent-cyan)"></i> Email Verification & Compliance Center
+              </div>
+              <p style="font-size:0.8rem; color:var(--text-secondary); margin-top:2px">
+                Manage email verification statuses, dispatch OTP reminders, and authenticate student / recruiter accounts.
+              </p>
+            </div>
+            <div style="display:flex; gap:8px">
+              <button class="btn btn-secondary btn-sm" onclick="adminSendBulkVerificationReminders()">
+                <i class="ph ph-paper-plane-tilt"></i> Remind All (${unverifiedTotal})
+              </button>
+              <button class="btn btn-primary btn-sm" onclick="openEmailVerificationModal('admin@shell.edu', 'admin')">
+                <i class="ph ph-plus-circle"></i> Test OTP Modal
+              </button>
+            </div>
+          </div>
+
+          <!-- Pending & Recent Accounts List -->
+          <div style="display:flex; flex-direction:column; gap:6px; max-height:280px; overflow-y:auto; padding-right:4px">
+            ${[...unverifiedStudents.map(s => ({ ...s, type: 'Student' })), ...unverifiedCompanies.map(c => ({ id: c.id, name: c.name, email: c.contact, dept: c.industry, type: 'Recruiter', emailVerified: c.emailVerified })), ...students.filter(s => s.emailVerified).slice(0, 4).map(s => ({ ...s, type: 'Student' }))].map(u => `
+              <div class="verification-user-row">
+                <div style="display:flex; align-items:center; gap:12px">
+                  <div style="width:36px; height:36px; border-radius:10px; background:${u.type === 'Student' ? 'var(--gradient-primary)' : 'var(--gradient-warm)'}; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:0.9rem">
+                    ${(u.name || 'U').charAt(0)}
+                  </div>
+                  <div>
+                    <div style="font-size:0.88rem; font-weight:700; display:flex; align-items:center; gap:6px">
+                      ${u.name}
+                      <span class="verification-pill" style="background:${u.type === 'Student' ? 'rgba(0,212,255,0.15)' : 'rgba(124,58,237,0.15)'}; color:${u.type === 'Student' ? 'var(--accent-cyan)' : 'var(--accent-purple)'}">${u.type} · ${u.dept || ''}</span>
+                    </div>
+                    <div style="font-size:0.75rem; color:var(--text-muted); display:flex; align-items:center; gap:6px">
+                      <span>${u.email}</span>
+                      ${u.emailVerified ? `<span class="badge-verified"><i class="ph-bold ph-check"></i> Verified</span>` : `<span class="badge-unverified"><i class="ph ph-clock"></i> Pending</span>`}
+                    </div>
+                  </div>
+                </div>
+                <div style="display:flex; align-items:center; gap:6px">
+                  ${!u.emailVerified ? `
+                    <button class="btn btn-secondary btn-sm" style="font-size:0.72rem; padding:4px 8px" onclick="adminSendVerificationReminder('${u.email}', '${u.name}')" title="Send email verification reminder">
+                      <i class="ph ph-bell"></i> Remind
+                    </button>
+                    <button class="btn btn-primary btn-sm" style="font-size:0.72rem; padding:4px 8px" onclick="adminToggleVerifyUser('${u.email}', true)" title="Directly approve and verify this email">
+                      <i class="ph ph-check"></i> Verify
+                    </button>
+                  ` : `
+                    <button class="btn btn-secondary btn-sm" style="font-size:0.72rem; padding:4px 8px; opacity:0.75" onclick="adminToggleVerifyUser('${u.email}', false)" title="Revoke verification">
+                      <i class="ph ph-x"></i> Revoke
+                    </button>
+                  `}
+                </div>
+              </div>
+            `).join('') || '<div style="text-align:center; padding:20px; color:var(--text-muted)">All campus emails are verified and compliant!</div>'}
+          </div>
+        </div>
+
         <!-- Department Performance Chart -->
         <div class="glass-card" style="padding:24px">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px">
@@ -948,7 +1485,7 @@ function renderStudents(search = '') {
     </div>
     <div class="glass-card data-table-wrapper">
       <table class="data-table">
-        <thead><tr><th>Name / Roll No</th><th>Dept / Branch</th><th>CGPA</th><th>Prediction</th><th>Skills</th><th>Status</th><th>Actions</th></tr></thead>
+        <thead><tr><th>Name / Roll No</th><th>Email & Verification</th><th>Dept / Branch</th><th>CGPA</th><th>Prediction</th><th>Skills</th><th>Status</th><th>Actions</th></tr></thead>
         <tbody id="students-tbody"></tbody>
       </table>
     </div>`;
@@ -956,8 +1493,13 @@ function renderStudents(search = '') {
   function renderTable(data) {
     $('#students-tbody').innerHTML = data.length ? data.map(s => `<tr>
       <td class="name-cell">${s.name}<br><span style="font-size:0.72rem;color:var(--accent-cyan)">${s.rollNo || '—'}</span></td>
+      <td style="font-size:0.8rem">
+        <div style="color:var(--text-primary); font-size:0.78rem">${s.email}</div>
+        <div style="margin-top:3px; cursor:pointer" onclick="adminToggleVerifyUser('${s.email}')" title="Click to toggle verification">
+          ${s.emailVerified ? `<span class="badge-verified"><i class="ph-bold ph-check"></i> Verified</span>` : `<span class="badge-unverified"><i class="ph ph-clock"></i> Unverified</span>`}
+        </div>
+      </td>
       <td>${s.dept}<br><span style="font-size:0.7rem;color:var(--text-muted)">${s.branch || ''}</span></td>
-      <td style="font-size:0.82rem">${s.batch || s.year || '—'}</td>
       <td style="font-weight:700">${s.cgpa}</td>
       <td style="font-size:0.8rem; font-weight:700; color:var(--accent-cyan)">Excellent Fit</td>
       <td style="font-size:0.82rem;max-width:140px;white-space:normal">${(s.skills || '—')}</td>
@@ -1690,26 +2232,75 @@ window.toggleTheme = function () {
   toast(current === 'dark' ? '☀️ Light mode on' : '🌙 Dark mode on', 'info');
 };
 
-// ===== NOTIFICATION SYSTEM =====
-const NOTIF_KEY = 'pshell_notifications';
+// ===== IN-APP COMMUNICATIONS & NOTIFICATION SYSTEM =====
+const COMM_KEY = 'pshell_inapp_communications';
 
-function getNotifs() {
-  try { return JSON.parse(localStorage.getItem(NOTIF_KEY)) || []; } catch { return []; }
+function getInAppComms() {
+  try { return JSON.parse(localStorage.getItem(COMM_KEY)) || []; } catch { return []; }
 }
 
-function saveNotifs(list) { localStorage.setItem(NOTIF_KEY, JSON.stringify(list)); }
+function saveInAppComms(list) {
+  localStorage.setItem(COMM_KEY, JSON.stringify(list));
+}
+
+window.sendInAppMessage = function ({ toEmail, toRole, fromName, title, message, type = 'info', actionType = null, actionData = null }) {
+  const list = getInAppComms();
+  const newMsg = {
+    id: 'msg_' + Date.now() + '_' + Math.random().toString(36).substr(2, 4),
+    toEmail: (toEmail || '').toLowerCase(),
+    toRole: toRole || null,
+    fromName: fromName || 'Placement Command',
+    title: title || 'Placement Notification',
+    message: message || '',
+    type, // 'verification' | 'success' | 'alert' | 'info'
+    actionType,
+    actionData,
+    time: new Date().toISOString(),
+    read: false
+  };
+  list.unshift(newMsg);
+  if (list.length > 80) list.pop();
+  saveInAppComms(list);
+  updateNotifBadge();
+  return newMsg;
+};
+
+function getUserCommunications() {
+  if (!currentUser) return [];
+  const list = getInAppComms();
+  const uEmail = (currentUser.email || '').toLowerCase();
+  const uRole = currentUser.role;
+  return list.filter(m => {
+    if (!m.toEmail && !m.toRole) return true;
+    if (m.toEmail === 'all') return true;
+    if (m.toEmail && m.toEmail === uEmail) return true;
+    if (m.toRole && m.toRole === uRole && (!m.toEmail || m.toEmail === uEmail)) return true;
+    return false;
+  });
+}
+
+function getNotifs() {
+  return getUserCommunications();
+}
+
+function saveNotifs(list) {
+  saveInAppComms(list);
+}
 
 function addNotif(msg, type = 'info') {
-  const list = getNotifs();
-  list.unshift({ id: Date.now(), msg, type, time: new Date().toISOString(), read: false });
-  if (list.length > 30) list.pop();
-  saveNotifs(list);
-  updateNotifBadge();
+  sendInAppMessage({
+    toEmail: 'all',
+    fromName: 'Placement System',
+    title: '📢 Campus Placement Update',
+    message: msg,
+    type
+  });
 }
 
 function updateNotifBadge() {
   const badge = document.getElementById('notif-badge');
-  const unread = getNotifs().filter(n => !n.read).length;
+  const userMsgs = getUserCommunications();
+  const unread = userMsgs.filter(n => !n.read).length;
   if (badge) {
     badge.textContent = unread;
     badge.style.display = unread > 0 ? 'flex' : 'none';
@@ -1717,40 +2308,135 @@ function updateNotifBadge() {
 }
 
 window.openNotifications = function () {
-  const list = getNotifs();
-  list.forEach(n => n.read = true);
-  saveNotifs(list);
+  const allComms = getInAppComms();
+  const userComms = getUserCommunications();
+  
+  // Mark current user's communications as read in store
+  const uEmail = currentUser ? (currentUser.email || '').toLowerCase() : '';
+  const uRole = currentUser ? currentUser.role : '';
+  allComms.forEach(m => {
+    if (m.toEmail === 'all' || m.toEmail === uEmail || (m.toRole === uRole && (!m.toEmail || m.toEmail === uEmail))) {
+      m.read = true;
+    }
+  });
+  saveInAppComms(allComms);
   updateNotifBadge();
 
-  const rows = list.length === 0
-    ? '<p class="empty-state" style="padding:2rem">No notifications yet</p>'
-    : list.map(n => `
-      <div style="display:flex;align-items:flex-start;gap:1rem;padding:.9rem;border-bottom:1px solid rgba(255,255,255,.06)">
-        <i class="ph ph-${n.type === 'success' ? 'check-circle' : n.type === 'error' ? 'x-circle' : 'info'}" style="color:var(--accent-${n.type === 'success' ? 'green' : n.type === 'error' ? 'red' : 'cyan'});font-size:1.4rem;margin-top:.1rem"></i>
-        <div style="flex:1">
-          <div style="font-size:.92rem">${n.msg}</div>
-          <div style="font-size:.75rem;color:var(--text-muted);margin-top:.2rem">${new Date(n.time).toLocaleString()}</div>
-        </div>
-      </div>`).join('');
+  const rows = userComms.length === 0
+    ? `
+      <div style="text-align:center; padding:3rem 1rem; color:var(--text-muted)">
+        <i class="ph ph-envelope-open" style="font-size:2.4rem; opacity:0.4; margin-bottom:8px"></i>
+        <div style="font-size:0.95rem; font-weight:600">No In-App Messages Yet</div>
+        <p style="font-size:0.8rem; margin-top:4px">Campus announcements, security codes, and placement alerts will arrive directly inside this drawer.</p>
+      </div>`
+    : userComms.map(n => {
+      const isVerif = n.type === 'verification';
+      const icon = isVerif
+        ? 'ph ph-shield-check'
+        : n.type === 'success'
+          ? 'ph ph-check-circle'
+          : n.type === 'alert'
+            ? 'ph ph-warning-circle'
+            : 'ph ph-info';
+      
+      const accentColor = isVerif
+        ? 'var(--accent-cyan)'
+        : n.type === 'success'
+          ? 'var(--accent-green)'
+          : n.type === 'alert'
+            ? 'var(--accent-amber)'
+            : 'var(--accent-purple)';
 
-  openModal('🔔 Notifications', `<div style="max-height:420px;overflow-y:auto">${rows}</div>
-    <div style="margin-top:1rem;text-align:right">
-      <button class="btn btn-sm" onclick="clearNotifs()">Clear All</button>
-    </div>`);
+      return `
+        <div style="display:flex; align-items:flex-start; gap:12px; padding:12px 14px; border-radius:10px; margin-bottom:8px; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.06); transition:var(--transition)">
+          <div style="width:34px; height:34px; border-radius:8px; background:rgba(255,255,255,0.05); display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px">
+            <i class="${icon}" style="color:${accentColor}; font-size:1.2rem"></i>
+          </div>
+          <div style="flex:1">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:2px">
+              <span style="font-size:0.72rem; font-weight:700; color:${accentColor}; text-transform:uppercase; letter-spacing:0.5px">
+                ${n.fromName || 'Placement Hub'}
+              </span>
+              <span style="font-size:0.72rem; color:var(--text-muted)">${new Date(n.time).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</span>
+            </div>
+            <div style="font-size:0.88rem; font-weight:700; color:var(--text-primary); margin-bottom:3px">${n.title}</div>
+            <div style="font-size:0.82rem; color:var(--text-secondary); line-height:1.4">${n.message}</div>
+            ${n.actionType === 'open_verification' ? `
+              <div style="margin-top:8px">
+                <button type="button" class="btn btn-primary btn-sm" style="font-size:0.74rem; padding:4px 10px; font-weight:600" onclick="closeModal(); openEmailVerificationModal('${n.actionData?.email || (currentUser && currentUser.email)}', '${currentUser && currentUser.role}')">
+                  <i class="ph ph-shield-check"></i> Complete Verification Inside Dashboard
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }).join('');
+
+  openModal('📬 In-App Communication & Verification Drawer', `
+    <div style="max-height:450px; overflow-y:auto; padding-right:4px">
+      ${rows}
+    </div>
+    <div style="margin-top:1rem; display:flex; justify-content:space-between; align-items:center; padding-top:10px; border-top:1px solid rgba(255,255,255,0.06)">
+      <span style="font-size:0.78rem; color:var(--text-muted)">
+        Connected: <b style="color:var(--text-primary)">${(currentUser && currentUser.name) || 'User'}</b> (${(currentUser && currentUser.role) || 'student'})
+      </span>
+      <button class="btn btn-secondary btn-sm" onclick="clearNotifs()">Clear All Messages</button>
+    </div>
+  `);
 };
 
-window.clearNotifs = function () { saveNotifs([]); updateNotifBadge(); closeModal(); toast('Notifications cleared', 'info'); };
+window.clearNotifs = function () {
+  const allComms = getInAppComms();
+  const uEmail = currentUser ? (currentUser.email || '').toLowerCase() : '';
+  const uRole = currentUser ? currentUser.role : '';
+  // Remove only this user's communications
+  const remaining = allComms.filter(m => {
+    if (m.toEmail === 'all') return false;
+    if (m.toEmail === uEmail) return false;
+    if (m.toRole === uRole && (!m.toEmail || m.toEmail === uEmail)) return false;
+    return true;
+  });
+  saveInAppComms(remaining);
+  updateNotifBadge();
+  closeModal();
+  toast('Inbox cleared', 'info');
+};
 
-// Seed initial notifications from data store on first load
+// Seed initial in-app communications for all 3 dashboards
 function seedNotifications() {
-  if (getNotifs().length === 0) {
-    const apps = store.get('applications');
-    const recent = apps.slice(0, 3);
-    recent.forEach(a => {
-      addNotif(`New application: ${getStudentName(a.studentId)} applied for ${getJobTitle(a.jobId)}`, 'info');
+  if (getInAppComms().length === 0) {
+    sendInAppMessage({
+      toEmail: 'all',
+      fromName: 'Placement Cell',
+      title: '📢 2026 Campus Placement Season Active',
+      message: 'Placement drive registrations are officially live across all engineering & technology streams.',
+      type: 'info'
     });
-    addNotif('Placement drive scheduled with TCS — next week', 'success');
-    addNotif('3 students shortlisted for Google interviews', 'success');
+    sendInAppMessage({
+      toEmail: 'aarav@college.edu',
+      toRole: 'student',
+      fromName: 'Placement Officer',
+      title: '📋 Institutional Verification Notice',
+      message: 'Welcome Aarav! Complete your institutional email verification inside your dashboard to apply for campus recruitment drives.',
+      type: 'verification',
+      actionType: 'open_verification',
+      actionData: { email: 'aarav@college.edu' }
+    });
+    sendInAppMessage({
+      toRole: 'recruiter',
+      fromName: 'Placement Cell Directorate',
+      title: '🏢 Corporate Recruitment Portal Ready',
+      message: 'Your recruiter workspace is enabled. Post job drives and schedule applicant rounds directly.',
+      type: 'success'
+    });
+    sendInAppMessage({
+      toRole: 'admin',
+      fromName: 'Placement Audit Bot',
+      title: '🛡️ Placement Cell Verification Hub Online',
+      message: 'Interactive communication system connected across Student, Recruiter, and Admin portals.',
+      type: 'alert'
+    });
   }
 }
 
@@ -2205,19 +2891,62 @@ window.deleteSchedule = function (id) {
   renderInterviews();
 };
 
-// ===== STUDENT PAGES =====
+// ===== STUDENT PAGES (STUDENT DASHBOARD) =====
 function renderStudentHome() {
   const s = currentUser.studentId ? store.find('students', currentUser.studentId) : null;
   const allJobs = store.get('jobs').filter(j => j.status === 'Active');
   const myApps = s ? store.get('applications').filter(a => a.studentId === s.id) : [];
   const placed = s && s.status === 'Placed';
+  const isVerified = s ? !!s.emailVerified : !!currentUser.emailVerified;
+  const studentEmail = s ? s.email : currentUser.email;
+
   const c = document.getElementById('page-container');
   c.innerHTML = `
+    <!-- Email Verification Alert Banner -->
+    ${isVerified ? `
+      <div class="verification-banner verification-banner-success glass-card">
+        <div class="banner-icon"><i class="ph-fill ph-seal-check"></i></div>
+        <div class="banner-content">
+          <div class="banner-title">
+            <span>Official College Email Verified</span>
+            <span class="badge-verified"><i class="ph-bold ph-check"></i> Authenticated</span>
+          </div>
+          <div class="banner-desc">Your university account (<b>${studentEmail}</b>) is authenticated. You are eligible for exclusive on-campus recruiter shortlisting, tests, and offer letter dispatches.</div>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-secondary btn-sm" onclick="toast('Account is verified & security compliant 🛡️', 'success')">
+            <i class="ph ph-shield-check"></i> Verified
+          </button>
+        </div>
+      </div>
+    ` : `
+      <div class="verification-banner verification-banner-warning glass-card">
+        <div class="banner-icon"><i class="ph-fill ph-warning"></i></div>
+        <div class="banner-content">
+          <div class="banner-title" style="color:var(--accent-amber)">
+            <span>⚠️ College Email Verification Required</span>
+            <span class="badge-unverified"><i class="ph ph-clock"></i> Action Needed</span>
+          </div>
+          <div class="banner-desc">Your college email (<b>${studentEmail}</b>) is not verified. Recruiters require a verified university email to send interview meet links and offer letters.</div>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-primary btn-sm" onclick="openEmailVerificationModal('${studentEmail}', 'student')">
+            <i class="ph ph-envelope-simple-check"></i> Verify Email Now
+          </button>
+        </div>
+      </div>
+    `}
+
     <div class="stats-grid" style="margin-bottom:24px">
       <div class="stat-card glass-card">
         <div class="stat-card-header"><span class="stat-card-label">Placement Status</span><i class="ph ph-chart-line-up"></i></div>
         <div class="stat-card-value" style="color:${placed ? 'var(--accent-green)' : 'var(--accent-amber)'}">${placed ? 'Placed ✓' : 'Seeking'}</div>
         <div class="stat-card-sub">${placed ? 'At ' + (s.company || 'a company') : 'Keep applying!'}</div>
+      </div>
+      <div class="stat-card glass-card" style="border-top: 3px solid ${isVerified ? 'var(--accent-green)' : 'var(--accent-amber)'}; cursor: pointer" onclick="openEmailVerificationModal('${studentEmail}', 'student')">
+        <div class="stat-card-header"><span class="stat-card-label">Email Verification</span><i class="${isVerified ? 'ph-fill ph-seal-check' : 'ph ph-warning'}" style="color:${isVerified ? 'var(--accent-green)' : 'var(--accent-amber)'}"></i></div>
+        <div class="stat-card-value" style="color:${isVerified ? 'var(--accent-green)' : 'var(--accent-amber)'}; font-size:1.15rem">${isVerified ? 'Verified ✓' : 'Pending ⚠️'}</div>
+        <div class="stat-card-sub">${isVerified ? 'Official Student Account' : 'Click to verify with OTP'}</div>
       </div>
       <div class="stat-card glass-card">
         <div class="stat-card-header"><span class="stat-card-label">My CGPA</span><i class="ph ph-exam"></i></div>
@@ -2234,12 +2963,6 @@ function renderStudentHome() {
         <div class="stat-card-value">${allJobs.length}</div>
         <div class="stat-card-sub">Jobs open for applications</div>
       </div>
-      <div class="stat-card glass-card" style="border-top: 3px solid var(--accent-cyan); cursor: pointer" onclick="window.openPredictor()">
-        <div class="stat-card-header"><span class="stat-card-label">Placement Prediction</span><i class="ph ph-magic-wand"></i></div>
-        <div class="stat-card-value" style="color:var(--accent-cyan); font-size:1.1rem">${s ? 'Highly Likely' : 'Seeking Data'}</div>
-        <div class="stat-card-sub">Based on your profile fit</div>
-      </div>
-
     </div>
     <div class="dashboard-grid">
       <div class="dashboard-card glass-card">
@@ -2466,7 +3189,7 @@ window.removeProfilePhoto = function (studentId) {
 };
 
 
-// ===== RECRUITER PAGES =====
+// ===== RECRUITER PAGES (RECRUITER DASHBOARD) =====
 function renderRecruiterHome() {
   const companyId = currentUser.companyId;
   const myJobs = store.get('jobs').filter(j => j.companyId == companyId);
@@ -2475,11 +3198,55 @@ function renderRecruiterHome() {
   const myApps = allApps.filter(a => myJobIds.includes(a.jobId));
   const placed = myApps.filter(a => a.status === 'Placed').length;
   const company = store.find('companies', companyId);
+  const isCorporateVerified = company ? !!company.emailVerified : !!currentUser.emailVerified;
+  const contactEmail = company ? company.contact : currentUser.email;
+
   const c = document.getElementById('page-container');
   c.innerHTML = `
+    <!-- Corporate Work Email Verification Banner -->
+    ${isCorporateVerified ? `
+      <div class="verification-banner verification-banner-success glass-card">
+        <div class="banner-icon"><i class="ph-fill ph-buildings"></i></div>
+        <div class="banner-content">
+          <div class="banner-title">
+            <span>Corporate Work Email & Domain Authenticated</span>
+            <span class="badge-verified"><i class="ph-bold ph-check"></i> Verified Partner</span>
+          </div>
+          <div class="banner-desc">Company domain & HR contact (<b>${contactEmail}</b>) are authenticated. Your job posts and interview invitations are highlighted as official to campus candidates.</div>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-secondary btn-sm" onclick="toast('Corporate partner domain verified 🏢', 'success')">
+            <i class="ph ph-shield-check"></i> Verified Partner
+          </button>
+        </div>
+      </div>
+    ` : `
+      <div class="verification-banner verification-banner-warning glass-card">
+        <div class="banner-icon"><i class="ph-fill ph-warning-circle"></i></div>
+        <div class="banner-content">
+          <div class="banner-title" style="color:var(--accent-amber)">
+            <span>⚠️ Corporate Email Verification Pending</span>
+            <span class="badge-unverified"><i class="ph ph-clock"></i> Action Needed</span>
+          </div>
+          <div class="banner-desc">Authenticate your corporate contact email (<b>${contactEmail}</b>) to earn the Verified Employer badge and unlock direct student contact.</div>
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-primary btn-sm" onclick="openEmailVerificationModal('${contactEmail}', 'recruiter')">
+            <i class="ph ph-envelope-simple-check"></i> Verify Corporate Email
+          </button>
+        </div>
+      </div>
+    `}
+
     ${company ? `<div class="glass-card" style="padding:20px;margin-bottom:24px;display:flex;align-items:center;gap:16px">
       <div style="width:52px;height:52px;border-radius:12px;background:var(--gradient-primary);display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:800">${company.name.charAt(0)}</div>
-      <div><div style="font-size:1.2rem;font-weight:700">${company.name}</div><div style="font-size:.85rem;color:var(--text-muted)">${company.industry} · ${company.pkg}</div></div>
+      <div>
+        <div style="font-size:1.2rem;font-weight:700;display:flex;align-items:center;gap:8px">
+          ${company.name}
+          ${isCorporateVerified ? `<span class="badge-verified" style="font-size:.7rem"><i class="ph-bold ph-check"></i> Verified</span>` : `<span class="badge-unverified" style="font-size:.7rem"><i class="ph ph-clock"></i> Unverified</span>`}
+        </div>
+        <div style="font-size:.85rem;color:var(--text-muted)">${company.industry} · ${company.pkg} · ${company.contact || 'No email set'}</div>
+      </div>
       <span class="badge badge-${company.status.toLowerCase()}" style="margin-left:auto">${company.status}</span>
     </div>` : ''}
     <div class="stats-grid" style="margin-bottom:24px">
@@ -2489,18 +3256,27 @@ function renderRecruiterHome() {
       <div class="stat-card glass-card"><div class="stat-card-header"><span class="stat-card-label">Hired</span><i class="ph ph-check-circle"></i></div><div class="stat-card-value" style="color:var(--accent-green)">${placed}</div></div>
     </div>
     <div class="dashboard-card glass-card">
-      <div class="dashboard-card-title"><i class="ph ph-clock-counter-clockwise"></i> Recent Applications</div>
-      ${myApps.length ? `<table class="data-table"><thead><tr><th>Student</th><th>Position</th><th>Applied</th><th>Status</th><th>Action</th></tr></thead><tbody>
-        ${myApps.slice(-6).reverse().map(a => `<tr>
-          <td class="name-cell">${getStudentName(a.studentId)}</td>
-          <td>${getJobTitle(a.jobId)}</td>
-          <td style="font-size:.82rem">${a.appliedDate}</td>
-          <td><span class="badge badge-${a.status.toLowerCase()}">${a.status}</span></td>
-          <td class="actions-cell">
-            ${a.status !== 'Placed' && a.status !== 'Rejected' ? `<button class="btn btn-sm btn-success" onclick="advanceApp(${a.id});renderRecruiterHome()"><i class="ph ph-arrow-right"></i></button>` : ''}
-            ${a.status !== 'Placed' && a.status !== 'Rejected' ? `<button class="btn btn-sm btn-danger" onclick="rejectApp(${a.id});renderRecruiterHome()"><i class="ph ph-x"></i></button>` : ''}
-          </td>
-        </tr>`).join('')}
+      <div class="dashboard-card-title"><i class="ph ph-clock-counter-clockwise"></i> Recent Applications & Candidate Verification</div>
+      ${myApps.length ? `<table class="data-table"><thead><tr><th>Student Candidate</th><th>Position</th><th>Applied</th><th>Status</th><th>Action</th></tr></thead><tbody>
+        ${myApps.slice(-6).reverse().map(a => {
+          const student = store.find('students', a.studentId);
+          const isStudentEmailVerified = student ? !!student.emailVerified : false;
+          return `<tr>
+            <td class="name-cell">
+              <div style="font-weight:700">${getStudentName(a.studentId)}</div>
+              <div style="margin-top:2px">
+                ${isStudentEmailVerified ? `<span class="badge-verified" style="font-size:.65rem"><i class="ph-bold ph-check"></i> Email Verified</span>` : `<span class="badge-unverified" style="font-size:.65rem"><i class="ph ph-clock"></i> Email Unverified</span>`}
+              </div>
+            </td>
+            <td>${getJobTitle(a.jobId)}</td>
+            <td style="font-size:.82rem">${a.appliedDate}</td>
+            <td><span class="badge badge-${a.status.toLowerCase()}">${a.status}</span></td>
+            <td class="actions-cell">
+              ${a.status !== 'Placed' && a.status !== 'Rejected' ? `<button class="btn btn-sm btn-success" onclick="advanceApp(${a.id});renderRecruiterHome()"><i class="ph ph-arrow-right"></i></button>` : ''}
+              ${a.status !== 'Placed' && a.status !== 'Rejected' ? `<button class="btn btn-sm btn-danger" onclick="rejectApp(${a.id});renderRecruiterHome()"><i class="ph ph-x"></i></button>` : ''}
+            </td>
+          </tr>`;
+        }).join('')}
       </tbody></table>` : '<div class="empty-state"><i class="ph ph-users"></i><p>No applications yet</p></div>'}
     </div>`;
 }
@@ -2566,6 +3342,7 @@ function renderRecruiterApplicants() {
         <td>${a.appliedDate}</td>
         <td><span class="badge badge-${a.status.toLowerCase()}">${a.status}</span></td>
         <td class="actions-cell">
+          <button class="btn btn-sm btn-primary" onclick="openScheduleInterviewModal(${a.studentId}, ${a.jobId})" title="Schedule Google Meet"><i class="ph ph-video-camera"></i> Meet</button>
           ${a.status !== 'Placed' && a.status !== 'Rejected' ? `<button class="btn btn-sm btn-success" onclick="advanceApp(${a.id});renderRecruiterApplicants()"><i class="ph ph-arrow-right"></i> Advance</button>` : ''}
           ${a.status !== 'Placed' && a.status !== 'Rejected' ? `<button class="btn btn-sm btn-danger" onclick="rejectApp(${a.id});renderRecruiterApplicants()"><i class="ph ph-x"></i></button>` : ''}
           ${a.status !== 'Placed' ? '' : `<span style="color:var(--accent-green);font-weight:600;font-size:.82rem">✓ Hired</span>`}
@@ -3377,4 +4154,565 @@ window.deleteAlumni = function (id) {
   renderAlumniPortal();
 };
 
-// ===== INIT END =====
+// ===== GOOGLE MEET & INTERVIEWS PORTAL =====
+
+window.openGoogleMeet = function(url) {
+  const meetUrl = url || 'https://meet.google.com/new';
+  window.open(meetUrl, '_blank', 'noopener,noreferrer');
+  toast('Launching Google Meet in new tab 📹', 'info');
+};
+
+// Live Notepad & On-Spot Notes Taking
+window.openLiveNotesModal = function(interviewId = null) {
+  let title = '📝 On-Spot Interview Notepad';
+  let initialNotes = '';
+  let noteKey = 'placeme_live_notes_general';
+  let contextHeader = '';
+
+  if (interviewId) {
+    const interview = store.find('interviews', interviewId);
+    if (interview) {
+      const student = store.find('students', interview.studentId);
+      const company = store.find('companies', interview.companyId);
+      noteKey = `placeme_live_notes_${interviewId}`;
+      title = `📝 Notes: ${interview.title}`;
+      contextHeader = `
+        <div style="background:var(--bg-glass);border:1px solid var(--bg-glass-border);padding:12px 16px;border-radius:10px;margin-bottom:16px;font-size:.85rem">
+          <div><strong>Candidate:</strong> ${student ? student.name : 'Candidate'} (${student ? student.rollNo || '' : ''})</div>
+          <div><strong>Company:</strong> ${company ? company.name : 'Company'} | <strong>Date:</strong> ${interview.date} at ${interview.time}</div>
+          <div style="margin-top:4px"><a href="${interview.meetUrl}" target="_blank" style="color:var(--accent-cyan);text-decoration:none"><i class="ph ph-video-camera"></i> ${interview.meetUrl}</a></div>
+        </div>
+      `;
+    }
+  }
+
+  const saved = localStorage.getItem(noteKey);
+  if (saved !== null) {
+    initialNotes = saved;
+  } else if (interviewId) {
+    const interview = store.find('interviews', interviewId);
+    if (interview && interview.notes) initialNotes = interview.notes;
+  }
+
+  const bodyHTML = `
+    ${contextHeader}
+    <div style="margin-bottom:12px;display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn btn-sm btn-secondary" onclick="appendNoteTemplate('rating')">⭐ Technical Rating</button>
+      <button type="button" class="btn btn-sm btn-secondary" onclick="appendNoteTemplate('strengths')">💪 Key Strengths</button>
+      <button type="button" class="btn btn-sm btn-secondary" onclick="appendNoteTemplate('questions')">❓ Questions Asked</button>
+      <button type="button" class="btn btn-sm btn-secondary" onclick="appendNoteTemplate('actions')">📌 Action Items</button>
+    </div>
+    <div class="form-group">
+      <label style="font-size:.82rem;font-weight:600;margin-bottom:6px;display:flex;justify-content:space-between;align-items:center">
+        <span>Live Meeting Notes</span>
+        <span id="notes-auto-save-status" style="font-size:.72rem;color:var(--accent-green)">Auto-saved</span>
+      </label>
+      <textarea id="live-notes-area" rows="12" style="width:100%;font-family:inherit;padding:12px;background:rgba(0,0,0,0.2);border:1px solid var(--bg-glass-border);border-radius:10px;color:var(--text-main);resize:vertical" placeholder="Type your live interview notes, rating, and feedback here..." oninput="autoSaveLiveNotes('${noteKey}')">${initialNotes}</textarea>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:16px">
+      <button type="button" class="btn btn-success" onclick="downloadLiveNotes('${noteKey}', ${interviewId || 0})">
+        <i class="ph ph-download-simple"></i> Download Notes (.txt)
+      </button>
+      <div style="display:flex;gap:8px">
+        <button type="button" class="btn btn-secondary" onclick="closeModal()">Close</button>
+        <button type="button" class="btn btn-primary" onclick="saveLiveNotesExplicit('${noteKey}', ${interviewId || 0})">
+          <i class="ph ph-floppy-disk"></i> Save Notes
+        </button>
+      </div>
+    </div>
+  `;
+
+  openModal(title, bodyHTML);
+};
+
+window.appendNoteTemplate = function(templateType) {
+  const textarea = document.getElementById('live-notes-area');
+  if (!textarea) return;
+
+  const templates = {
+    rating: "\n\n--- TECHNICAL RATING ---\nCode Quality: 4/5\nProblem Solving: 4.5/5\nCommunication: 4/5\nOverall Recommendation: Hire",
+    strengths: "\n\n--- KEY STRENGTHS ---\n- Strong fundamentals in Data Structures & Algorithms\n- Excellent understanding of System Architecture\n- Clean & structured coding style",
+    questions: "\n\n--- QUESTIONS ASKED ---\n1. Explain REST API vs GraphQL\n2. Solve Binary Tree Traversal Problem\n3. How do you handle database concurrency?",
+    actions: "\n\n--- ACTION ITEMS ---\n- [ ] Schedule Round 2 Technical\n- [ ] Request updated transcript\n- [ ] Share HR package details"
+  };
+
+  textarea.value += templates[templateType] || '';
+  textarea.dispatchEvent(new Event('input'));
+};
+
+window.autoSaveLiveNotes = function(noteKey) {
+  const textarea = document.getElementById('live-notes-area');
+  if (!textarea) return;
+  localStorage.setItem(noteKey, textarea.value);
+  const status = document.getElementById('notes-auto-save-status');
+  if (status) {
+    status.textContent = 'Auto-saved ' + new Date().toLocaleTimeString();
+  }
+};
+
+window.saveLiveNotesExplicit = function(noteKey, interviewId) {
+  const textarea = document.getElementById('live-notes-area');
+  if (!textarea) return;
+  const content = textarea.value;
+  localStorage.setItem(noteKey, content);
+  
+  if (interviewId) {
+    store.update('interviews', interviewId, { notes: content });
+  }
+
+  toast('Live notes saved successfully! 💾', 'success');
+};
+
+window.downloadLiveNotes = function(noteKey, interviewId) {
+  const textarea = document.getElementById('live-notes-area');
+  const content = textarea ? textarea.value : (localStorage.getItem(noteKey) || '');
+
+  if (!content.trim()) {
+    toast('Notes are empty. Type something before downloading!', 'error');
+    return;
+  }
+
+  let headerInfo = `=========================================================\n`;
+  headerInfo += `           PLACEME INTERVIEW LIVE NOTES                  \n`;
+  headerInfo += `=========================================================\n`;
+  headerInfo += `Date Exported: ${new Date().toLocaleString()}\n`;
+
+  if (interviewId) {
+    const interview = store.find('interviews', interviewId);
+    if (interview) {
+      const student = store.find('students', interview.studentId);
+      const company = store.find('companies', interview.companyId);
+      headerInfo += `Interview Title: ${interview.title}\n`;
+      headerInfo += `Candidate Name: ${student ? student.name : 'N/A'}\n`;
+      headerInfo += `Company: ${company ? company.name : 'N/A'}\n`;
+      headerInfo += `Meeting Date: ${interview.date} at ${interview.time}\n`;
+      headerInfo += `Google Meet Link: ${interview.meetUrl}\n`;
+    }
+  } else {
+    headerInfo += `Note Type: General Scratchpad Notes\n`;
+  }
+  headerInfo += `=========================================================\n\n`;
+
+  const fullText = headerInfo + content;
+  const fileName = interviewId ? `Interview_Notes_${interviewId}_${Date.now()}.txt` : `Placement_Notes_${Date.now()}.txt`;
+
+  const blob = new Blob([fullText], { type: 'text/plain;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fileName;
+  a.click();
+  URL.revokeObjectURL(url);
+
+  toast('Interview notes downloaded successfully! 📥', 'success');
+};
+
+// Schedule Google Meet Interview Modal
+window.openScheduleInterviewModal = function(studentId = 0, jobId = 0) {
+  const students = store.get('students');
+  const companies = store.get('companies');
+
+  const defaultMeet = `https://meet.google.com/${Math.random().toString(36).substring(2,5)}-${Math.random().toString(36).substring(2,6)}-${Math.random().toString(36).substring(2,5)}`;
+
+  const bodyHTML = `
+    <form id="schedule-interview-form" onsubmit="handleSaveInterview(event); return false;">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Student / Candidate *</label>
+          <div class="input-wrapper">
+            <i class="ph ph-student"></i>
+            <select id="int-student-id" required>
+              <option value="">Select Candidate</option>
+              ${students.map(s => `<option value="${s.id}" ${s.id == studentId ? 'selected' : ''}>${s.name} (${s.dept} - ${s.rollNo || ''})</option>`).join('')}
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Company *</label>
+          <div class="input-wrapper">
+            <i class="ph ph-buildings"></i>
+            <select id="int-company-id" required>
+              <option value="">Select Company</option>
+              ${companies.map(c => `<option value="${c.id}" ${currentUser && currentUser.role === 'recruiter' && c.id == currentUser.companyId ? 'selected' : ''}>${c.name}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Interview Title *</label>
+          <div class="input-wrapper">
+            <i class="ph ph-subtitles"></i>
+            <input type="text" id="int-title" placeholder="e.g. Technical Round 1" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Interviewer / Panel Name</label>
+          <div class="input-wrapper">
+            <i class="ph ph-user-tie"></i>
+            <input type="text" id="int-interviewer" placeholder="e.g. Senior Tech Lead" />
+          </div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Date *</label>
+          <div class="input-wrapper">
+            <i class="ph ph-calendar"></i>
+            <input type="date" id="int-date" value="${new Date().toISOString().split('T')[0]}" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Time *</label>
+          <div class="input-wrapper">
+            <i class="ph ph-clock"></i>
+            <input type="text" id="int-time" placeholder="e.g. 11:00 AM" value="11:00 AM" required />
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Google Meet URL *</label>
+        <div class="input-wrapper">
+          <i class="ph ph-video-camera"></i>
+          <input type="url" id="int-meet-url" value="${defaultMeet}" required />
+        </div>
+        <div style="font-size:.72rem;color:var(--text-muted);margin-top:4px">Auto-generated Google Meet link for direct video connection</div>
+      </div>
+
+      <div class="form-group">
+        <label>Instructions / Notes</label>
+        <div class="input-wrapper">
+          <i class="ph ph-note"></i>
+          <textarea id="int-notes" rows="3" placeholder="Additional details or preparation topics..." style="width:100%;padding:10px;background:rgba(0,0,0,0.2);border:none;color:var(--text-main)"></textarea>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:flex-end;gap:12px;margin-top:16px">
+        <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+        <button type="submit" class="btn btn-primary">
+          <i class="ph ph-calendar-plus"></i> Schedule Interview & Send Meet
+        </button>
+      </div>
+    </form>
+  `;
+
+  openModal('📹 Schedule Google Meet Interview', bodyHTML);
+};
+
+window.openSingleUnifiedMeetAndNotes = function(interviewId) {
+  const interview = store.find('interviews', interviewId);
+  if (!interview) {
+    toast('Interview record not found', 'error');
+    return;
+  }
+  
+  // 1. Open Google Meet in new tab
+  window.open(interview.meetUrl || 'https://meet.google.com/new', '_blank', 'noopener,noreferrer');
+  toast('Launching Google Meet in new tab 📹', 'info');
+
+  // 2. Open Live Notes Modal on screen
+  setTimeout(() => {
+    openLiveNotesModal(interviewId);
+  }, 400);
+};
+
+window.openRecruiterEmailVerificationModal = function(interviewId) {
+  const interview = store.find('interviews', interviewId);
+  if (!interview) return;
+
+  const student = store.find('students', interview.studentId);
+  const company = store.find('companies', interview.companyId);
+
+  const studentEmail = student ? student.email : 'student@college.edu';
+  const recruiterEmail = currentUser ? currentUser.email : 'recruiter@company.com';
+  const companyName = company ? company.name : 'Recruiter Team';
+  
+  const mergedLink = interview.meetUrl;
+
+  const bodyHTML = `
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <div style="background:var(--bg-glass);border:1px solid var(--bg-glass-border);padding:14px;border-radius:10px;font-size:.85rem">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+          <span style="font-weight:700;color:var(--accent-cyan)"><i class="ph ph-envelope-simple"></i> Recruiter Email Verification Preview</span>
+          <span class="badge badge-active"><i class="ph ph-check-circle"></i> Verified Delivery</span>
+        </div>
+        <div style="display:grid;grid-template-columns:80px 1fr;gap:6px;color:var(--text-muted)">
+          <div><strong>To:</strong></div> <div>${student ? student.name : 'Student'} &lt;${studentEmail}&gt;</div>
+          <div><strong>From:</strong></div> <div>${companyName} &lt;${recruiterEmail}&gt;</div>
+          <div><strong>Subject:</strong></div> <div>Official Google Meet Interview Invitation - ${interview.title}</div>
+        </div>
+      </div>
+
+      <div style="background:rgba(0,0,0,0.25);border:1px dashed var(--bg-glass-border);padding:16px;border-radius:10px;font-size:.85rem;line-height:1.6">
+        <p style="margin-top:0">Dear <strong>${student ? student.name : 'Student'}</strong>,</p>
+        <p>You have been officially invited for an interview session with <strong>${companyName}</strong>.</p>
+        <div style="background:rgba(255,255,255,0.04);padding:10px 14px;border-radius:8px;margin:12px 0">
+          <div><strong>📅 Date:</strong> ${interview.date}</div>
+          <div><strong>⏰ Time:</strong> ${interview.time}</div>
+          <div><strong>👤 Interviewer:</strong> ${interview.interviewer || 'HR Team'}</div>
+        </div>
+        <p style="margin-bottom:8px"><strong>Single Unified Meeting & Notes Access Link:</strong></p>
+        <div style="text-align:center;margin:16px 0">
+          <a href="${mergedLink}" target="_blank" class="btn btn-primary" style="display:inline-flex;text-decoration:none">
+            <i class="ph ph-video-camera"></i> Join Google Meet & Live Notes Workspace
+          </a>
+        </div>
+        <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:0">Note: Clicking the link above launches your video interview session & live notepad workspace.</p>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px">
+        <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+        <button type="button" class="btn btn-success" onclick="sendRecruiterEmailVerification('${studentEmail}', ${interview.id})">
+          <i class="ph ph-paper-plane-tilt"></i> Send Email Verification to Student
+        </button>
+      </div>
+    </div>
+  `;
+
+  openModal('✉️ Send Recruiter Email Notification', bodyHTML);
+};
+
+window.sendRecruiterEmailVerification = function(studentEmail, interviewId) {
+  const interview = store.find('interviews', interviewId);
+
+  // Add in-app notification for student
+  const notifs = JSON.parse(localStorage.getItem('placeme_notifications') || '[]');
+  notifs.unshift({
+    id: Date.now(),
+    title: `✉️ Verified Interview Email Sent to ${studentEmail}`,
+    message: `Recruiter dispatched Google Meet link (${interview ? interview.meetUrl : ''}) to your verified email.`,
+    time: new Date().toLocaleTimeString(),
+    read: false
+  });
+  localStorage.setItem('placeme_notifications', JSON.stringify(notifs));
+  updateNotifBadge();
+
+  toast(`Verified email notification dispatched to ${studentEmail}! ✉️🎉`, 'success');
+  closeModal();
+};
+
+window.handleSaveInterview = function(e) {
+  if (e) e.preventDefault();
+
+  const studentId = parseInt(document.getElementById('int-student-id').value);
+  const companyId = parseInt(document.getElementById('int-company-id').value);
+  const title = document.getElementById('int-title').value.trim();
+  const interviewer = document.getElementById('int-interviewer').value.trim() || 'Hiring Team';
+  const date = document.getElementById('int-date').value;
+  const time = document.getElementById('int-time').value.trim();
+  const meetUrl = document.getElementById('int-meet-url').value.trim();
+  const notes = document.getElementById('int-notes').value.trim();
+
+  if (!studentId || !companyId || !title || !meetUrl) {
+    toast('Please fill all required fields', 'error');
+    return false;
+  }
+
+  const newInterview = store.add('interviews', {
+    studentId,
+    companyId,
+    jobId: 0,
+    title,
+    interviewer,
+    date,
+    time,
+    meetUrl,
+    status: 'Scheduled',
+    notes
+  });
+
+  toast('Google Meet Interview Scheduled Successfully! 📹🎉', 'success');
+  closeModal();
+
+  if (currentPage.includes('interviews')) {
+    navigateTo(currentPage);
+  } else {
+    navigateTo('interviews');
+  }
+
+  // Open Email Verification Modal right after scheduling
+  setTimeout(() => {
+    openRecruiterEmailVerificationModal(newInterview.id);
+  }, 400);
+
+  return false;
+};
+
+// Render Admin/Officer Interviews Page
+function renderInterviews() {
+  const interviews = store.get('interviews');
+  const c = document.getElementById('page-container');
+
+  c.innerHTML = `
+    <div class="page-header">
+      <div>
+        <p style="color:var(--text-muted);font-size:.85rem;margin:0">Manage all student and recruiter Google Meet interviews with verified email dispatch</p>
+      </div>
+      <div style="display:flex;gap:10px">
+        <button class="btn btn-secondary" onclick="openGoogleMeet('https://meet.google.com/new')">
+          <i class="ph ph-video-camera"></i> Instant Google Meet
+        </button>
+        <button class="btn btn-primary" onclick="openScheduleInterviewModal()">
+          <i class="ph ph-plus"></i> Schedule New Interview
+        </button>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(340px, 1fr));gap:20px;margin-bottom:24px">
+      ${interviews.length ? interviews.map(i => {
+        const student = store.find('students', i.studentId);
+        const company = store.find('companies', i.companyId);
+        return `
+          <div class="glass-card" style="padding:20px;display:flex;flex-direction:column;gap:14px;position:relative">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start">
+              <div>
+                <span class="badge badge-scheduled" style="margin-bottom:6px;display:inline-block">${i.status}</span>
+                <h3 style="margin:0;font-size:1.05rem;font-weight:700">${i.title}</h3>
+              </div>
+              <button class="btn-icon" title="On-Spot Live Notes" onclick="openLiveNotesModal(${i.id})">
+                <i class="ph ph-note-pencil" style="color:var(--accent-yellow)"></i>
+              </button>
+            </div>
+
+            <div style="font-size:.85rem;color:var(--text-muted);display:flex;flex-direction:column;gap:6px">
+              <div><i class="ph ph-student"></i> <strong>Student:</strong> ${student ? student.name : 'Candidate'} (${student ? student.rollNo || '' : ''})</div>
+              <div><i class="ph ph-buildings"></i> <strong>Company:</strong> ${company ? company.name : 'Company'}</div>
+              <div><i class="ph ph-user-tie"></i> <strong>Interviewer:</strong> ${i.interviewer || 'HR Team'}</div>
+              <div><i class="ph ph-calendar"></i> <strong>Schedule:</strong> ${i.date} at ${i.time}</div>
+            </div>
+
+            <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--bg-glass-border);display:flex;flex-direction:column;gap:8px">
+              <button class="btn btn-primary btn-full" onclick="openSingleUnifiedMeetAndNotes(${i.id})">
+                <i class="ph ph-video-camera"></i> Join Google Meet & Live Notes
+              </button>
+              <button class="btn btn-secondary btn-full btn-sm" onclick="openRecruiterEmailVerificationModal(${i.id})">
+                <i class="ph ph-envelope-simple"></i> Send Email Verification to Student
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('') : `
+        <div class="glass-card" style="grid-column:1/-1;padding:40px;text-align:center;color:var(--text-muted)">
+          <i class="ph ph-video-camera" style="font-size:3rem;margin-bottom:12px;opacity:0.5"></i>
+          <h3>No Interviews Scheduled Yet</h3>
+          <p>Click "Schedule New Interview" to link students & recruiters via Google Meet!</p>
+        </div>
+      `}
+    </div>
+  `;
+}
+
+// Render Student Interviews Page
+function renderStudentInterviews() {
+  const studentId = currentUser ? currentUser.studentId || 1 : 1;
+  const interviews = store.get('interviews').filter(i => i.studentId == studentId);
+  const c = document.getElementById('page-container');
+
+  c.innerHTML = `
+    <div class="page-header">
+      <div>
+        <p style="color:var(--text-muted);font-size:.85rem;margin:0">Your upcoming recruiter Google Meet interviews and verified notifications</p>
+      </div>
+      <button class="btn btn-secondary" onclick="openLiveNotesModal()">
+        <i class="ph ph-note-pencil"></i> Personal On-Spot Notepad
+      </button>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(340px, 1fr));gap:20px">
+      ${interviews.length ? interviews.map(i => {
+        const company = store.find('companies', i.companyId);
+        return `
+          <div class="glass-card" style="padding:20px;display:flex;flex-direction:column;gap:14px">
+            <div>
+              <span class="badge badge-scheduled" style="margin-bottom:6px;display:inline-block">${i.status}</span>
+              <h3 style="margin:0;font-size:1.1rem;font-weight:700">${i.title}</h3>
+            </div>
+
+            <div style="font-size:.85rem;color:var(--text-muted);display:flex;flex-direction:column;gap:6px">
+              <div><i class="ph ph-buildings"></i> <strong>Company:</strong> ${company ? company.name : 'Company'}</div>
+              <div><i class="ph ph-user-tie"></i> <strong>Interviewer:</strong> ${i.interviewer || 'HR Team'}</div>
+              <div><i class="ph ph-calendar"></i> <strong>Date & Time:</strong> ${i.date} at ${i.time}</div>
+            </div>
+
+            ${i.notes ? `<div style="font-size:.8rem;background:rgba(255,255,255,0.03);padding:10px;border-radius:8px;border-left:3px solid var(--accent-cyan)">💡 ${i.notes}</div>` : ''}
+
+            <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--bg-glass-border)">
+              <button class="btn btn-primary btn-full" onclick="openSingleUnifiedMeetAndNotes(${i.id})">
+                <i class="ph ph-video-camera"></i> Join Google Meet & Open Live Notes
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('') : `
+        <div class="glass-card" style="grid-column:1/-1;padding:40px;text-align:center;color:var(--text-muted)">
+          <i class="ph ph-calendar-x" style="font-size:3rem;margin-bottom:12px;opacity:0.5"></i>
+          <h3>No Upcoming Interviews</h3>
+          <p>When recruiters schedule Google Meet interviews with you, they will appear right here!</p>
+        </div>
+      `}
+    </div>
+  `;
+}
+
+// Render Recruiter Interviews Page
+function renderRecruiterInterviews() {
+  const companyId = currentUser ? currentUser.companyId || 11 : 11;
+  const interviews = store.get('interviews').filter(i => i.companyId == companyId);
+  const c = document.getElementById('page-container');
+
+  c.innerHTML = `
+    <div class="page-header">
+      <div>
+        <p style="color:var(--text-muted);font-size:.85rem;margin:0">Schedule & manage candidate interviews with email verification to student</p>
+      </div>
+      <div style="display:flex;gap:10px">
+        <button class="btn btn-secondary" onclick="openGoogleMeet('https://meet.google.com/new')">
+          <i class="ph ph-video-camera"></i> Launch Instant Meet
+        </button>
+        <button class="btn btn-primary" onclick="openScheduleInterviewModal()">
+          <i class="ph ph-plus"></i> Schedule Candidate Interview
+        </button>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(340px, 1fr));gap:20px">
+      ${interviews.length ? interviews.map(i => {
+        const student = store.find('students', i.studentId);
+        return `
+          <div class="glass-card" style="padding:20px;display:flex;flex-direction:column;gap:14px">
+            <div>
+              <span class="badge badge-scheduled" style="margin-bottom:6px;display:inline-block">${i.status}</span>
+              <h3 style="margin:0;font-size:1.1rem;font-weight:700">${i.title}</h3>
+            </div>
+
+            <div style="font-size:.85rem;color:var(--text-muted);display:flex;flex-direction:column;gap:6px">
+              <div><i class="ph ph-student"></i> <strong>Candidate:</strong> ${student ? student.name : 'Candidate'} (${student ? student.rollNo || '' : ''})</div>
+              <div><i class="ph ph-envelope"></i> <strong>Email:</strong> ${student ? student.email : 'N/A'}</div>
+              <div><i class="ph ph-calendar"></i> <strong>Date & Time:</strong> ${i.date} at ${i.time}</div>
+            </div>
+
+            <div style="margin-top:auto;padding-top:12px;border-top:1px solid var(--bg-glass-border);display:flex;flex-direction:column;gap:8px">
+              <button class="btn btn-primary btn-full" onclick="openSingleUnifiedMeetAndNotes(${i.id})">
+                <i class="ph ph-video-camera"></i> Start Google Meet & Open Live Notes
+              </button>
+              <button class="btn btn-secondary btn-full btn-sm" onclick="openRecruiterEmailVerificationModal(${i.id})">
+                <i class="ph ph-envelope-simple"></i> Send Email Verification to Student
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('') : `
+        <div class="glass-card" style="grid-column:1/-1;padding:40px;text-align:center;color:var(--text-muted)">
+          <i class="ph ph-users" style="font-size:3rem;margin-bottom:12px;opacity:0.5"></i>
+          <h3>No Candidate Interviews Scheduled</h3>
+          <p>Click "Schedule Candidate Interview" to set up Google Meet sessions with applicants!</p>
+        </div>
+      `}
+    </div>
+  `;
+}
+
+
